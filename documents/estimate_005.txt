@@ -1,0 +1,3 @@
+Cost Model Validation
+
+Estimating models were evaluated using MAE, RMSE, R-squared, residual analysis, and holdout validation. Analysts preferred interpretable cost drivers and traceable historical evidence alongside model accuracy.

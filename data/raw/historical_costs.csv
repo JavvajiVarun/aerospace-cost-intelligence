@@ -1,0 +1,1201 @@
+record_id,component,platform,material,supplier,complexity,weight_kg,quantity,manufacturing_hours,engineering_hours,year,actual_cost_usd
+1,Avionics Module,KC-46,Steel,Skyline Systems,High,323.47,77,1388.2,686.3,2021,449771.27
+2,Control Unit,F/A-18,Steel,Skyline Systems,Medium,1213.22,102,391.8,632.2,2022,319156.45
+3,Radar Assembly,KC-46,Composite,AeroWorks,Low,176.61,39,1724.8,30.0,2023,417864.66
+4,Actuator,f-15,Steel,Vector Manufacturing,Medium,,30,503.0,1768.3,2019,466765.21
+5,Actuator,T-7A,Aluminum,Skyline Systems,Low,1124.35,94,220.4,1099.6,2024,199593.79
+6,Landing Gear Component,KC-46,Aluminum,Vector Manufacturing,High,1131.6,58,1516.1,736.1,2023,627052.47
+7,Avionics Module,T-7A,Steel,Precision Dynamics,Medium,301.29,110,1979.9,987.9,2022,580679.26
+8,Control Unit,T-7A,Titanium,Vector Manufacturing,Low,111.2,22,2568.3,92.1,2025,547043.64
+9,Hydraulic Pump,F/A-18,Aluminum,Precision Dynamics,Low,684.23,19,2357.2,329.1,2024,328972.5
+10,Avionics Module,KC-46,Titanium,Vector Manufacturing,High,,83,2577.4,1129.6,2026,1203580.64
+11,Radar Assembly,T-7A,Steel,AeroWorks,Medium,1054.92,59,2289.8,935.4,2026,918710.66
+12,Landing Gear Component,KC-46,Composite,AeroWorks,High,547.91,109,2121.6,1421.0,2025,1021234.4
+13,Control Unit,F/A-18,Steel,Skyline Systems,High,685.04,76,70.0,1192.6,2020,382278.39
+14,Control Unit,KC-46,Titanium,Skyline Systems,Medium,187.96,53,1893.3,1090.6,2019,716647.19
+15,Control Unit,F-15,Aluminum,Skyline Systems,Medium,859.97,24,396.6,1471.2,2020,441068.59
+16,Control Unit,F-15,Titanium,Precision Dynamics,Medium,294.58,25,213.7,141.5,2024,156973.66
+17,Radar Assembly,T-7A,Aluminum,Vector Manufacturing,High,1024.9,113,503.0,1249.8,2025,561161.94
+18,Avionics Module,T-7A,Steel,Precision Dynamics,Low,125.33,34,2476.9,1293.8,2025,578991.47
+19,Landing Gear Component,KC-46,Steel,Skyline Systems,Medium,1464.32,75,2241.8,509.8,2024,605933.72
+20,Actuator,F/A-18,Aluminum,Vector Manufacturing,Low,1033.1,122,2848.4,368.3,2024,331356.76
+21,Radar Assembly,T-7A,Aluminum,Skyline Systems,Medium,288.96,134,2937.8,400.7,2026,566237.73
+22,Actuator,T-7A,Aluminum,Skyline Systems,Medium,40.86,40,2684.1,372.7,2024,406359.95
+23,Hydraulic Pump,KC-46,Composite,Vector Manufacturing,Medium,515.01,17,433.5,952.3,2019,361417.15
+24,Landing Gear Component,T-7A,Steel,Vector Manufacturing,Medium,246.16,116,2640.0,261.4,2022,461907.07
+25,Control Unit,F/A-18,Aluminum,Precision Dynamics,Medium,343.25,103,2522.4,1193.5,2021,579249.36
+26,Radar Assembly,KC-46,Composite,Precision Dynamics,Low,1311.67,50,2618.4,207.0,2023,742620.58
+27,Actuator,F-15,Titanium,AeroWorks,Medium,912.74,89,489.0,67.9,2023,204375.24
+28,Control Unit,KC-46,Titanium,Skyline Systems,High,281.16,29,385.7,588.3,2020,350826.33
+29,Radar Assembly,F-15,Composite,Vector Manufacturing,Medium,843.86,105,2774.5,361.5,2020,858933.22
+30,Actuator,F/A-18,Aluminum,Precision Dynamics,Medium,398.56,109,554.5,1779.8,2018,273627.79
+31,Actuator,KC-46,Aluminum,Precision Dynamics,High,1464.78,45,1131.1,559.3,2020,436190.54
+32,Hydraulic Pump,T-7A,Steel,AeroWorks,Low,68.48,70,1389.7,415.3,2025,205866.83
+33,Avionics Module,KC-46,Aluminum,Precision Dynamics,Medium,1103.83,50,408.3,370.3,2023,243773.8
+34,Radar Assembly,T-7A,Steel,AeroWorks,Low,1164.04,5,101.1,685.5,2026,329740.75
+35,Landing Gear Component,T-7A,Aluminum,Vector Manufacturing,High,119.4,19,2982.5,1098.4,2026,879126.7
+36,Avionics Module,F/A-18,Aluminum,Skyline Systems,Medium,274.37,144,2634.9,1411.9,2025,561086.94
+37,Landing Gear Component,F-15,Aluminum,AeroWorks,Medium,588.77,68,2740.5,668.9,2019,536796.53
+38,Control Unit,F-15,Titanium,AeroWorks,Low,1304.87,23,882.3,1134.2,2021,635213.6
+39,Hydraulic Pump,F/A-18,Aluminum,Vector Manufacturing,Low,814.76,7,691.5,878.1,2018,206669.3
+40,Radar Assembly,F-15,Aluminum,Vector Manufacturing,Medium,989.85,53,1300.6,1526.8,2018,755103.46
+41,Avionics Module,T-7A,Composite,Vector Manufacturing,Medium,1178.86,147,1381.8,1032.9,2020,575325.13
+42,Control Unit,KC-46,Aluminum,AeroWorks,High,1245.62,58,56.6,536.0,2020,271808.26
+43,Control Unit,KC-46,Titanium,AeroWorks,High,724.9,149,2346.6,1272.4,2018,1019481.02
+44,Actuator,F/A-18,Aluminum,AeroWorks,Medium,773.01,73,2990.1,1479.7,2025,633026.18
+45,Avionics Module,KC-46,Titanium,Vector Manufacturing,Medium,1082.65,114,1604.9,848.5,2022,692641.93
+46,Landing Gear Component,KC-46,Aluminum,Vector Manufacturing,High,409.75,118,1189.2,1777.2,2023,517876.77
+47,Actuator,KC-46,Steel,Vector Manufacturing,Medium,1284.64,5,1202.5,1584.8,2023,579161.16
+48,Landing Gear Component,F/A-18,Aluminum,AeroWorks,Medium,50.76,1,324.4,370.6,2026,121695.33
+49,Control Unit,F/A-18,Composite,AeroWorks,High,309.74,138,827.8,1420.4,2019,538753.33
+50,Control Unit,KC-46,Composite,Vector Manufacturing,Low,1204.3,139,1526.3,1089.7,2021,524710.4
+51,Control Unit,F-15,Aluminum,Vector Manufacturing,High,523.58,20,1318.3,972.0,2020,440952.86
+52,Hydraulic Pump,F/A-18,Aluminum,Skyline Systems,Low,241.75,97,1653.3,934.8,2022,231163.34
+53,Actuator,F-15,Aluminum,AeroWorks,Medium,296.4,138,2553.2,1539.1,2022,445587.82
+54,Actuator,KC-46,Steel,AeroWorks,High,805.52,142,706.7,1107.4,2025,420591.79
+55,Actuator,T-7A,Aluminum,AeroWorks,Medium,1272.35,45,121.9,977.1,2023,282444.44
+56,Avionics Module,F-15,Composite,Skyline Systems,Medium,124.56,122,153.1,107.0,2020,77240.21
+57,Radar Assembly,F-15,Steel,Vector Manufacturing,Medium,65.11,97,437.1,818.0,2023,286835.9
+58,Avionics Module,T-7A,Composite,Skyline Systems,Low,708.45,139,1728.6,1636.3,2026,522452.5
+59,Control Unit,T-7A,Titanium,Precision Dynamics,Low,1435.16,22,2432.2,1286.9,2023,965587.8
+60,Control Unit,KC-46,Composite,Vector Manufacturing,Medium,432.93,90,2664.9,110.7,2023,584755.46
+61,Landing Gear Component,F/A-18,Aluminum,AeroWorks,Medium,1439.57,4,1919.9,1593.5,2019,822096.1
+62,Control Unit,KC-46,Titanium,Vector Manufacturing,Medium,1333.77,54,1233.3,1491.5,2018,919840.78
+63,Actuator,F/A-18,Aluminum,Vector Manufacturing,Low,439.04,2,497.4,993.1,2019,182230.8
+64,Landing Gear Component,KC-46,Composite,Skyline Systems,High,1229.08,66,1228.2,59.9,2018,496848.46
+65,Actuator,F-15,Steel,Vector Manufacturing,Medium,1035.08,121,1023.9,1021.1,2022,404744.18
+66,Hydraulic Pump,F-15,Composite,Skyline Systems,Medium,777.5,99,2615.3,117.2,2025,425142.1
+67,Landing Gear Component,F-15,Aluminum,Precision Dynamics,Medium,645.92,48,1480.7,590.3,2022,336638.41
+68,Actuator,F/A-18,Composite,Precision Dynamics,Low,1226.94,64,709.5,1139.5,2023,393943.61
+69,Avionics Module,KC-46,Titanium,Vector Manufacturing,Medium,,55,894.9,1645.0,2025,906392.16
+70,Actuator,F-15,Titanium,SKYLINE_SYSTEMS,Medium,1140.27,110,444.0,656.9,2024,312567.73
+71,Control Unit,F/A-18,Composite,AeroWorks,Low,1497.42,40,2759.0,1550.8,2023,981138.44
+72,Hydraulic Pump,F-15,Titanium,VECTOR_MANUFACTURING,High,728.2,14,189.0,1654.7,2025,772646.12
+73,Actuator,KC-46,Titanium,AeroWorks,High,1214.25,76,78.0,57.5,2020,220029.52
+74,Avionics Module,f-15,Steel,Skyline Systems,Medium,1296.47,124,581.6,446.2,2021,291662.68
+75,Control Unit,KC-46,Aluminum,AeroWorks,High,333.17,72,2440.2,1283.6,2021,808279.76
+76,Actuator,T-7A,Aluminum,Skyline Systems,High,82.26,31,1589.5,1367.2,2025,494035.27
+77,Hydraulic Pump,T-7A,Aluminum,Precision Dynamics,Medium,619.03,7,1892.5,718.5,2021,450882.98
+78,Hydraulic Pump,KC-46,Aluminum,Precision Dynamics,Medium,1287.97,141,1098.9,1189.0,2026,395750.53
+79,Radar Assembly,F-15,Composite,Skyline Systems,Medium,447.87,114,243.3,1109.6,2019,438305.64
+80,Control Unit,KC-46,Steel,Vector Manufacturing,Medium,1056.02,24,2574.2,1336.8,2019,768537.56
+81,Landing Gear Component,T-7A,Titanium,Precision Dynamics,Low,30.88,12,608.0,1299.2,2024,500543.14
+82,Actuator,T-7A,Titanium,Vector Manufacturing,Low,545.94,20,137.9,172.9,2024,129572.77
+83,Avionics Module,F/A-18,Titanium,Precision Dynamics,Medium,930.96,57,1735.2,301.7,2024,568514.06
+84,Control Unit,KC-46,Steel,AeroWorks,High,212.04,121,286.5,256.3,2020,140059.13
+85,Radar Assembly,F/A-18,Composite,AeroWorks,High,1346.98,24,323.5,1679.8,2018,1173169.85
+86,Control Unit,F15,Composite,AeroWorks,Medium,251.29,122,2409.1,1646.1,2020,714344.79
+87,Avionics Module,F15,Titanium,Skyline Systems,Low,1366.49,1,1495.2,1439.4,2022,948025.65
+88,Hydraulic Pump,F-15,Aluminum,Skyline Systems,Medium,340.26,111,754.9,227.8,2021,119054.52
+89,Control Unit,F-15,Titanium,Precision Dynamics,Medium,1491.53,43,1071.9,1042.2,2026,739730.53
+90,Control Unit,T-7A,Steel,Precision Dynamics,High,915.03,144,2198.6,353.3,2025,537423.26
+91,Actuator,F-15,Titanium,Vector Manufacturing,High,144.83,71,236.4,675.7,2024,258762.97
+92,Control Unit,KC-46,Steel,Skyline Systems,High,116.61,41,384.8,495.4,2018,216844.55
+93,Landing Gear Component,F/A-18,Steel,AeroWorks,High,130.88,37,1864.1,1495.5,2019,736077.53
+94,Actuator,F-15,Aluminum,AeroWorks,High,893.04,124,1836.6,277.1,2021,401226.35
+95,Landing Gear Component,KC-46,Aluminum,Precision Dynamics,Medium,1218.18,61,2918.5,1170.2,2023,735644.45
+96,Hydraulic Pump,T-7A,Titanium,Precision Dynamics,Low,616.38,53,1148.7,1771.3,2024,669725.85
+97,Hydraulic Pump,F/A-18,Aluminum,Vector Manufacturing,Low,678.36,110,232.6,1243.0,2020,191207.7
+98,Control Unit,T-7A,Aluminum,Skyline Systems,Medium,892.15,81,1631.1,161.0,2018,290985.37
+99,Radar Assembly,T-7A,Steel,Vector Manufacturing,Medium,808.9,99,1929.5,1636.0,2020,988139.27
+100,Avionics Module,F-15,Titanium,Skyline Systems,Low,1038.33,67,453.2,1164.7,2025,488226.55
+101,Control Unit,KC-46,Aluminum,Precision Dynamics,High,718.24,10,1676.5,832.2,2026,582783.37
+102,Hydraulic Pump,F/A-18,Steel,Skyline Systems,Low,1076.51,1,625.4,1194.3,2026,362102.88
+103,Control Unit,T-7A,Steel,Skyline Systems,High,1496.02,6,2540.4,1584.7,2023,1070817.4
+104,Avionics Module,KC-46,Aluminum,Skyline Systems,High,538.44,86,2512.1,869.3,2018,742869.44
+105,Control Unit,T-7A,Composite,AeroWorks,Medium,38.08,77,1311.7,965.8,2026,469557.05
+106,Control Unit,T-7A,Composite,Skyline Systems,Medium,205.93,112,2901.6,825.4,2019,745926.1
+107,Control Unit,F/A-18,Steel,Precision Dynamics,Medium,839.2,134,2940.1,149.2,2020,540483.36
+108,Radar Assembly,F-15,Steel,Vector Manufacturing,Medium,529.5,27,422.6,1421.0,2026,634871.48
+109,Actuator,F/A-18,Aluminum,Vector Manufacturing,Low,1411.17,143,1128.4,245.0,2022,192302.13
+110,Control Unit,KC-46,Composite,Skyline Systems,High,948.62,139,1817.0,722.3,2019,675749.84
+111,Hydraulic Pump,T-7A,Titanium,Vector Manufacturing,Medium,790.13,92,291.1,708.5,2022,362265.97
+112,Control Unit,F/A-18,Composite,Skyline Systems,Medium,1201.1,80,1172.7,518.5,2018,410759.83
+113,Radar Assembly,KC-46,Steel,AeroWorks,Medium,402.71,27,813.1,736.5,2020,394810.93
+114,Actuator,KC-46,Aluminum,Skyline Systems,Medium,1233.21,27,2858.1,1120.1,2026,618843.98
+115,Radar Assembly,KC-46,Aluminum,Vector Manufacturing,Medium,24.53,3,1258.3,574.3,2020,447481.11
+116,Radar Assembly,F/A-18,Steel,AeroWorks,Medium,937.12,97,2297.5,327.1,2026,645415.69
+117,Avionics Module,T-7A,Steel,AeroWorks,Low,1403.44,65,1184.6,1567.5,2022,602121.56
+118,Avionics Module,T-7A,Aluminum,Precision Dynamics,Medium,1186.03,29,430.2,1748.1,2023,460205.35
+119,Hydraulic Pump,F/A-18,Steel,Vector Manufacturing,Medium,1283.38,20,2594.9,836.3,2024,615873.82
+120,Avionics Module,F/A-18,Composite,Skyline Systems,Medium,607.49,10,41.2,602.1,2022,240015.16
+121,Actuator,F-15,Titanium,Vector Manufacturing,Low,1239.87,96,205.6,104.5,2018,173119.98
+122,Control Unit,F15,Titanium,Vector Manufacturing,Medium,835.23,103,1118.6,85.6,2026,311971.19
+123,Radar Assembly,T-7A,Aluminum,Skyline Systems,Medium,935.44,95,2073.2,719.3,2022,540862.28
+124,Actuator,KC-46,Steel,Skyline Systems,Medium,107.19,17,1051.4,1675.8,2023,459707.62
+125,Landing Gear Component,KC-46,Aluminum,Precision Dynamics,Low,318.3,7,236.3,1320.7,2022,280964.8
+126,Radar Assembly,F-15,Composite,AeroWorks,Low,835.43,16,980.8,641.7,2023,513575.21
+127,Avionics Module,T-7A,Titanium,Precision Dynamics,Medium,107.03,112,765.1,1743.1,2021,711578.07
+128,Control Unit,F-15,Steel,Skyline Systems,Low,1117.34,111,56.0,783.2,2025,214143.57
+129,Radar Assembly,T-7A,Aluminum,AeroWorks,Medium,1263.28,44,1623.0,512.7,2020,572434.86
+130,Radar Assembly,F/A-18,Aluminum,AeroWorks,High,1382.14,9,385.3,778.9,2023,546744.69
+131,Radar Assembly,F/A-18,Steel,AeroWorks,Medium,170.62,48,891.0,396.5,2023,331013.09
+132,Radar Assembly,T-7A,Titanium,Skyline Systems,High,1410.79,121,1937.9,1596.4,2022,1807629.67
+133,Avionics Module,F/A-18,Titanium,Vector Manufacturing,Low,120.08,22,2186.3,662.9,2018,685320.32
+134,Radar Assembly,KC-46,Composite,Vector Manufacturing,Low,721.6,119,819.8,1191.2,2021,538361.39
+135,Control Unit,T-7A,Composite,Precision Dynamics,Medium,1263.57,70,1014.4,712.5,2018,455689.56
+136,Hydraulic Pump,KC-46,Composite,Skyline Systems,High,124.06,22,770.9,1625.1,2022,679465.59
+137,Radar Assembly,T-7A,Aluminum,Vector Manufacturing,High,46.98,140,2872.4,1163.4,2024,912560.66
+138,Avionics Module,F/A-18,Steel,Skyline Systems,Low,56.92,78,603.9,889.1,2022,221306.17
+139,Actuator,KC-46,Composite,Precision Dynamics,High,776.68,101,582.2,255.2,2024,253918.34
+140,Actuator,F/A-18,Titanium,Precision Dynamics,Medium,1221.16,15,1357.3,1625.4,2021,791767.01
+141,Landing Gear Component,T-7A,Aluminum,Skyline Systems,Medium,208.59,56,600.3,993.3,2020,294649.02
+142,Hydraulic Pump,F-15,Composite,Precision Dynamics,Low,204.42,95,503.9,527.4,2022,138401.64
+143,Hydraulic Pump,F-15,Titanium,Vector Manufacturing,High,861.45,97,323.8,1582.7,2020,608469.75
+144,Actuator,T-7A,Steel,Vector Manufacturing,Low,366.76,10,1934.9,116.9,2025,246421.08
+145,Landing Gear Component,F-15,Composite,AeroWorks,High,1100.72,91,1851.8,579.1,2025,860128.46
+146,Landing Gear Component,KC-46,Steel,Skyline Systems,Medium,1425.46,141,1964.5,975.6,2021,652440.71
+147,Avionics Module,KC-46,Titanium,Precision Dynamics,Medium,1153.73,118,2329.0,624.9,2025,753977.37
+148,Hydraulic Pump,T-7A,Titanium,SKYLINE_SYSTEMS,Medium,1318.22,31,1006.0,868.6,2018,671641.22
+149,Control Unit,T-7A,Titanium,Precision Dynamics,High,788.99,136,2758.5,490.5,2019,1089683.59
+150,Avionics Module,T-7A,Aluminum,Precision Dynamics,Low,1251.83,102,2210.3,251.5,2020,330041.05
+151,Landing Gear Component,F-15,Steel,Precision Dynamics,Low,290.7,9,,85.6,2021,294800.13
+152,Hydraulic Pump,F/A-18,Composite,AeroWorks,Medium,121.15,20,2174.0,300.6,2020,444832.27
+153,Landing Gear Component,F/A-18,Aluminum,Vector Manufacturing,Medium,990.81,138,1101.0,1716.2,2022,542429.43
+154,Hydraulic Pump,KC-46,Aluminum,AeroWorks,Low,96.89,32,877.8,1044.2,2025,246186.05
+155,Actuator,F-15,Composite,Precision Dynamics,Low,1340.87,15,1290.7,890.3,2022,415376.7
+156,Radar Assembly,F/A-18,Aluminum,AeroWorks,Medium,1043.5,68,327.2,704.1,2022,396530.79
+157,Avionics Module,F/A-18,Titanium,AeroWorks,Low,1429.26,79,1375.8,1281.0,2018,613745.92
+158,Radar Assembly,F-15,Titanium,Precision Dynamics,Low,484.55,86,167.7,271.4,2020,187095.09
+159,Radar Assembly,F-15,Steel,Vector Manufacturing,High,739.51,99,51.7,511.5,2025,290887.69
+160,Control Unit,F/A-18,Aluminum,Vector Manufacturing,Medium,1117.7,149,2797.2,1187.5,2025,661499.32
+161,Landing Gear Component,F-15,Steel,Precision Dynamics,High,379.31,114,2080.4,872.7,2018,693845.76
+162,Radar Assembly,F-15,Titanium,SKYLINE_SYSTEMS,High,821.94,4,1703.1,1390.8,2018,1830164.05
+163,Actuator,F/A-18,Steel,Vector Manufacturing,Low,996.01,14,1049.7,1616.9,2025,371517.73
+164,Actuator,F-15,Aluminum,AeroWorks,Medium,1468.64,1,1728.8,1485.6,2019,603891.32
+165,Actuator,T-7A,Titanium,Vector Manufacturing,Medium,1122.16,59,2679.1,347.9,2023,722430.3
+166,Control Unit,F-15,Titanium,AeroWorks,Medium,194.83,53,1971.0,182.8,2025,433941.28
+167,Hydraulic Pump,F/A-18,Aluminum,AeroWorks,Low,723.49,140,1823.3,321.6,2025,189758.3
+168,Hydraulic Pump,F/A-18,Aluminum,Precision Dynamics,Low,891.38,55,1402.2,1414.7,2022,381608.62
+169,Actuator,KC-46,Aluminum,AeroWorks,Low,237.0,5,1063.3,1646.6,2021,315899.64
+170,Avionics Module,T-7A,Aluminum,Vector Manufacturing,Medium,659.31,132,2107.7,1667.3,2024,564619.92
+171,Avionics Module,KC-46,Aluminum,Vector Manufacturing,High,440.33,39,2943.7,550.8,2024,749136.17
+172,Avionics Module,F/A-18,Composite,Precision Dynamics,Medium,195.86,136,1297.3,1515.8,2025,650790.81
+173,Control Unit,F/A-18,Titanium,Vector Manufacturing,Medium,777.82,116,1200.9,974.5,2022,585350.35
+174,Control Unit,F/A-18,Composite,Vector Manufacturing,High,265.14,132,1307.2,1484.6,2026,633817.45
+175,Control Unit,KC-46,Composite,Vector Manufacturing,Medium,894.0,123,1299.6,996.1,2024,615442.72
+176,Actuator,KC-46,Aluminum,Vector Manufacturing,Low,271.15,22,2972.2,279.7,2018,348932.18
+177,Control Unit,KC-46,Steel,Skyline Systems,High,1090.92,94,2132.1,161.0,2020,533840.93
+178,Avionics Module,KC-46,Composite,AeroWorks,Medium,308.96,62,1103.2,1723.9,2025,700692.75
+179,Landing Gear Component,T-7A,Steel,Vector Manufacturing,Low,1346.5,94,1139.6,777.9,2019,368284.72
+180,Radar Assembly,T-7A,Titanium,Skyline Systems,Medium,58.79,112,1315.2,643.9,2024,531909.44
+181,Landing Gear Component,KC-46,Titanium,Vector Manufacturing,High,792.56,75,148.7,654.2,2021,443270.91
+182,Avionics Module,F/A-18,Aluminum,Vector Manufacturing,Medium,493.76,47,1602.3,694.5,2019,377638.49
+183,Actuator,F/A-18,Titanium,AeroWorks,Medium,353.11,137,2441.7,1702.1,2022,789463.26
+184,Control Unit,KC-46,Composite,Precision Dynamics,Low,717.97,99,1995.3,131.6,2026,320725.33
+185,Actuator,F/A-18,Composite,AeroWorks,Low,1266.19,132,627.3,231.9,2026,185244.8
+186,Actuator,F-15,Aluminum,AeroWorks,Low,1374.61,36,2195.0,1425.6,2021,511116.29
+187,Avionics Module,T-7A,Steel,Vector Manufacturing,Medium,468.81,125,2169.6,997.9,2018,581448.52
+188,Actuator,F/A-18,Aluminum,Vector Manufacturing,High,248.28,49,817.1,248.8,2025,187023.29
+189,Hydraulic Pump,KC-46,Composite,Vector Manufacturing,Low,1085.81,69,1883.7,81.3,2026,286400.82
+190,Hydraulic Pump,KC-46,Aluminum,Vector Manufacturing,Medium,881.36,129,1848.4,419.1,2023,296878.73
+191,Control Unit,F/A-18,Composite,Skyline Systems,Low,317.5,53,2525.8,484.2,2023,508512.67
+192,Radar Assembly,T-7A,Composite,Skyline Systems,Low,1145.24,38,442.8,45.3,2022,279504.75
+193,Radar Assembly,KC-46,Aluminum,Vector Manufacturing,Medium,788.02,137,616.7,404.6,2018,230020.8
+194,Actuator,T-7A,Aluminum,Skyline Systems,Medium,987.02,144,1478.5,1334.2,2019,392123.98
+195,Landing Gear Component,F-15,Composite,Skyline Systems,Medium,551.82,47,170.7,1542.7,2019,510510.6
+196,Avionics Module,T-7A,Aluminum,AeroWorks,Medium,669.86,46,1270.2,1618.9,2026,631357.56
+197,Actuator,T-7A,Titanium,Skyline Systems,Medium,286.91,34,2373.1,714.0,2018,614243.81
+198,Avionics Module,T-7A,Composite,Vector Manufacturing,Low,1139.64,4,480.2,588.6,2023,306378.53
+199,Actuator,F-15,Steel,Skyline Systems,Low,252.38,83,1401.4,1799.8,2021,338267.6
+200,Landing Gear Component,F/A-18,Titanium,Precision Dynamics,High,1171.89,38,2969.7,1389.4,2018,1508322.15
+201,Actuator,KC-46,Titanium,AeroWorks,High,1201.05,127,1537.5,976.5,2026,807374.98
+202,Landing Gear Component,F-15,Aluminum,AeroWorks,High,1124.97,26,1515.0,473.5,2018,420554.06
+203,Actuator,F/A-18,Composite,Skyline Systems,High,48.75,95,1694.0,591.9,2025,426694.97
+204,Control Unit,F/A-18,Aluminum,Skyline Systems,Medium,424.24,76,590.6,937.3,2024,292776.78
+205,Actuator,F-15,Aluminum,Vector Manufacturing,High,713.14,92,475.6,984.9,2025,291492.91
+206,Hydraulic Pump,F-15,Aluminum,Vector Manufacturing,Medium,901.41,17,2045.0,44.3,2019,358498.06
+207,Control Unit,F/A-18,Composite,Precision Dynamics,Low,1380.45,70,1211.5,1727.7,2025,545499.24
+208,Landing Gear Component,KC-46,Aluminum,Vector Manufacturing,Low,575.9,94,898.1,1044.6,2023,231971.99
+209,Hydraulic Pump,F-15,Composite,Skyline Systems,Low,1315.03,51,132.9,1068.7,2021,354671.35
+210,Control Unit,f-15,Steel,Precision Dynamics,Low,261.88,131,2544.3,396.4,2024,353168.88
+211,Hydraulic Pump,F-15,Composite,Vector Manufacturing,Medium,569.5,79,135.7,1381.7,2021,358322.11
+212,Control Unit,T-7A,Composite,AeroWorks,Medium,97.38,55,2260.0,1332.3,2020,668558.01
+213,Control Unit,F/A-18,Composite,Skyline Systems,High,1118.88,5,1170.7,189.4,2020,572537.95
+214,Actuator,KC-46,Composite,Vector Manufacturing,Medium,242.97,26,1812.1,1079.1,2023,490985.35
+215,Control Unit,T-7A,Aluminum,Skyline Systems,Low,400.39,72,773.1,1191.6,2023,286395.64
+216,Hydraulic Pump,KC-46,Steel,Vector Manufacturing,Medium,1167.35,60,500.0,1507.3,2020,520963.68
+217,Avionics Module,T-7A,Titanium,AeroWorks,Medium,811.38,130,1618.8,386.8,2020,614079.83
+218,Avionics Module,F/A-18,Titanium,Skyline Systems,Low,40.68,118,2099.0,1582.2,2026,693555.49
+219,Actuator,KC-46,Composite,Vector Manufacturing,Medium,23.31,24,618.7,841.4,2022,221055.46
+220,Landing Gear Component,F/A-18,Composite,Skyline Systems,Medium,775.78,89,1331.6,191.8,2025,325501.42
+221,Avionics Module,KC-46,Steel,Vector Manufacturing,Medium,471.33,68,1356.2,208.0,2020,359686.9
+222,Actuator,KC-46,Titanium,Precision Dynamics,High,286.86,16,679.3,372.1,2020,308521.96
+223,Control Unit,T-7A,Titanium,Skyline Systems,High,,100,1712.5,523.3,2020,738735.41
+224,Hydraulic Pump,T-7A,Titanium,Precision Dynamics,Medium,358.09,81,472.0,903.6,2022,355995.37
+225,Control Unit,F/A-18,Titanium,Vector Manufacturing,Low,896.47,14,1548.9,1352.8,2025,818250.68
+226,Hydraulic Pump,KC-46,Titanium,AeroWorks,High,,70,375.8,352.4,2022,287140.75
+227,Control Unit,T-7A,Aluminum,Precision Dynamics,Medium,296.38,110,1477.2,1786.9,2020,457556.79
+228,Radar Assembly,KC-46,Aluminum,AeroWorks,Low,,49,962.3,307.5,2026,220251.45
+229,Radar Assembly,F/A-18,Steel,Skyline Systems,Medium,370.55,54,1378.6,1086.9,2023,595434.61
+230,Hydraulic Pump,KC-46,Titanium,AeroWorks,Medium,64.15,17,1323.9,1673.5,2021,679910.18
+231,Actuator,F/A-18,Composite,Precision Dynamics,Medium,476.03,31,2727.5,1501.9,2018,819555.63
+232,Landing Gear Component,F-15,Steel,Vector Manufacturing,Low,1354.89,147,1490.2,1173.2,2023,458226.73
+233,Avionics Module,F-15,Aluminum,Precision Dynamics,Medium,1250.42,93,2462.8,1293.6,2023,794666.57
+234,Control Unit,T-7A,Aluminum,AeroWorks,Low,570.57,27,707.9,258.9,2026,164918.31
+235,Actuator,F/A-18,Aluminum,AeroWorks,Low,872.23,72,1082.2,37.2,2020,160183.13
+236,Control Unit,F-15,Composite,AeroWorks,Low,859.69,29,262.3,792.8,2019,268160.9
+237,Radar Assembly,F/A-18,Aluminum,Vector Manufacturing,High,1246.53,66,1285.4,179.3,2026,561865.3
+238,Actuator,T-7A,Titanium,Skyline Systems,Medium,369.71,22,2019.4,656.8,2022,559546.22
+239,Hydraulic Pump,F/A-18,Composite,Vector Manufacturing,Medium,458.65,93,2521.0,418.3,2018,511193.37
+240,Radar Assembly,KC-46,Composite,AeroWorks,Medium,466.64,85,1715.1,1651.1,2018,1037296.87
+241,Avionics Module,KC-46,Aluminum,Precision Dynamics,High,80.49,95,1934.6,1586.5,2022,697061.53
+242,Radar Assembly,T-7A,Aluminum,AeroWorks,Medium,485.74,67,564.7,1477.7,2023,589134.9
+243,Avionics Module,KC-46,Aluminum,Precision Dynamics,High,1319.31,43,150.1,1290.8,2020,595000.36
+244,Radar Assembly,F15,Aluminum,SKYLINE_SYSTEMS,Medium,1369.74,38,2383.4,294.2,2021,754923.66
+245,Radar Assembly,F-15,Aluminum,Vector Manufacturing,Low,182.26,33,534.4,106.1,2024,126462.02
+246,Avionics Module,F-15,Steel,Precision Dynamics,Medium,697.93,64,309.9,1183.9,2026,443354.08
+247,Control Unit,KC-46,Composite,Vector Manufacturing,Medium,584.4,68,2815.2,1163.2,2022,740113.91
+248,Actuator,KC-46,Titanium,Skyline Systems,High,744.25,101,2892.0,677.6,2021,988558.8
+249,Control Unit,T-7A,Steel,Precision Dynamics,High,840.98,8,1864.1,861.4,2021,688514.53
+250,Avionics Module,F-15,Aluminum,Vector Manufacturing,Medium,49.98,42,1160.8,890.7,2019,335304.22
+251,Hydraulic Pump,F/A-18,Composite,Precision Dynamics,High,1266.52,128,2506.4,447.1,2018,771142.27
+252,Actuator,F-15,Steel,AeroWorks,Medium,1461.02,137,646.0,579.2,2025,305683.68
+253,Hydraulic Pump,F-15,Composite,Vector Manufacturing,Medium,987.04,139,1311.0,764.7,2018,395572.83
+254,Hydraulic Pump,F-15,Composite,VECTOR_MANUFACTURING,Medium,997.47,46,1096.8,1093.7,2025,502219.44
+255,Radar Assembly,T-7A,Aluminum,AeroWorks,Low,801.41,21,2741.6,1721.4,2020,850770.47
+256,Avionics Module,F-15,Aluminum,Vector Manufacturing,High,514.72,30,2762.5,978.5,2024,846986.75
+257,Control Unit,KC-46,Aluminum,Vector Manufacturing,Low,240.49,20,1966.6,1321.5,2026,455836.46
+258,Avionics Module,F/A-18,Titanium,Vector Manufacturing,Medium,884.41,143,367.8,1456.5,2024,811851.18
+259,Hydraulic Pump,F/A-18,Composite,Precision Dynamics,Medium,86.51,132,1467.3,222.0,2024,269722.23
+260,Radar Assembly,T-7A,Titanium,Skyline Systems,Low,1240.26,121,766.2,1182.6,2020,645960.2
+261,Control Unit,KC-46,Steel,Skyline Systems,Low,642.95,109,2659.4,878.2,2023,413222.03
+262,Hydraulic Pump,F/A-18,Titanium,Skyline Systems,Medium,633.84,52,449.7,1038.9,2023,414780.48
+263,Hydraulic Pump,F-15,Aluminum,Skyline Systems,Low,504.21,71,200.8,88.4,2021,55406.28
+264,Landing Gear Component,F-15,Aluminum,Skyline Systems,Medium,1454.64,126,2125.1,1633.1,2018,675016.69
+265,Landing Gear Component,KC-46,Steel,Skyline Systems,Medium,278.88,122,1381.7,1716.0,2026,557684.85
+266,Radar Assembly,F-15,Steel,Skyline Systems,Low,243.94,78,2521.6,26.2,2019,408217.23
+267,Actuator,T-7A,Titanium,Skyline Systems,Low,264.99,125,260.9,398.8,2026,146099.93
+268,Actuator,F/A-18,Aluminum,AeroWorks,High,994.62,52,2411.2,340.7,2026,465810.89
+269,Radar Assembly,KC-46,Steel,AeroWorks,High,1488.01,62,150.5,1410.7,2018,787520.83
+270,Radar Assembly,F-15,Aluminum,Vector Manufacturing,Low,368.5,126,123.1,1084.6,2024,246129.38
+271,Hydraulic Pump,KC-46,Composite,Vector Manufacturing,High,1360.31,57,1405.5,335.7,2023,612152.45
+272,Avionics Module,T-7A,Aluminum,Skyline Systems,Medium,432.35,113,695.0,1468.9,2020,426900.29
+273,Avionics Module,F/A-18,Aluminum,AeroWorks,Medium,978.89,68,1797.4,649.2,2025,490800.73
+274,Landing Gear Component,F-15,Titanium,Vector Manufacturing,Medium,79.94,45,116.4,840.3,2019,312562.99
+275,Actuator,KC-46,Titanium,AeroWorks,Medium,753.57,33,144.8,709.4,2020,285030.59
+276,Actuator,F/A-18,Titanium,Precision Dynamics,High,988.76,91,,948.1,2026,938412.45
+277,Actuator,F/A-18,Titanium,Precision Dynamics,Medium,813.75,72,662.1,874.7,2024,441239.65
+278,Control Unit,F/A-18,Composite,AeroWorks,Medium,,56,1983.0,508.8,2019,588541.43
+279,Avionics Module,F-15,Titanium,Vector Manufacturing,Medium,1246.18,111,2259.8,775.7,2019,789152.16
+280,Avionics Module,F/A-18,Titanium,Skyline Systems,Low,1455.8,1,215.6,1636.8,2020,674288.97
+281,Hydraulic Pump,F15,Titanium,Precision Dynamics,Medium,699.61,14,2318.5,915.2,2018,863193.53
+282,Actuator,F-15,Aluminum,Skyline Systems,Low,961.16,144,834.5,1651.2,2019,228036.2
+283,Control Unit,F/A-18,Steel,AeroWorks,Medium,1189.81,99,1193.1,999.2,2023,473744.92
+284,Actuator,F-15,Aluminum,Precision Dynamics,Low,377.4,82,296.5,1388.5,2018,210961.65
+285,Actuator,F/A-18,Steel,Skyline Systems,Low,1299.39,3,2522.3,542.6,2020,434675.12
+286,Landing Gear Component,KC-46,Aluminum,Precision Dynamics,Medium,434.7,90,1699.8,1426.9,2020,468140.19
+287,Avionics Module,F-15,Composite,Vector Manufacturing,Medium,1168.23,65,1533.8,490.5,2026,550691.15
+288,Radar Assembly,F-15,Titanium,AeroWorks,Medium,185.91,90,2906.9,54.8,2026,808970.19
+289,Radar Assembly,F-15,Composite,AeroWorks,Low,446.81,7,1030.1,306.1,2025,366772.94
+290,Actuator,T-7A,Titanium,Skyline Systems,Medium,809.76,83,2676.7,58.5,2021,527879.43
+291,Control Unit,F/A-18,Aluminum,VECTOR_MANUFACTURING,Medium,796.88,87,2170.3,1705.8,2022,565679.86
+292,Hydraulic Pump,F/A-18,Composite,Precision Dynamics,Medium,1278.64,44,2788.4,1800.0,2022,959078.18
+293,Landing Gear Component,F-15,Steel,AeroWorks,Medium,1494.27,9,2727.1,1376.8,2025,925671.06
+294,Hydraulic Pump,f-15,Steel,Vector Manufacturing,Medium,178.67,145,2973.4,212.5,2024,457636.72
+295,Radar Assembly,F/A-18,Titanium,Precision Dynamics,Medium,421.65,106,429.8,1620.1,2026,737418.54
+296,Radar Assembly,f-15,Steel,AeroWorks,High,549.25,93,2396.2,1343.9,2022,1127450.05
+297,Landing Gear Component,T-7A,Composite,Skyline Systems,High,728.8,115,2421.3,611.4,2026,782860.89
+298,Actuator,KC-46,Steel,Precision Dynamics,Medium,750.99,100,1947.3,914.1,2024,395152.98
+299,Hydraulic Pump,F/A-18,Aluminum,Vector Manufacturing,Medium,1287.17,21,865.4,1197.9,2024,351260.38
+300,Avionics Module,KC-46,Steel,Precision Dynamics,Low,1160.43,68,2896.8,62.8,2023,433925.09
+301,Actuator,T-7A,Steel,Skyline Systems,High,47.9,133,645.1,912.7,2021,243621.92
+302,Control Unit,F/A-18,Composite,Skyline Systems,Medium,693.43,43,1518.7,1323.7,2023,704352.5
+303,Avionics Module,F-15,Titanium,AeroWorks,Medium,934.75,145,1583.6,355.0,2021,645355.26
+304,Landing Gear Component,F/A-18,Titanium,Precision Dynamics,High,701.39,10,519.0,809.9,2023,554481.74
+305,Radar Assembly,T-7A,Composite,AeroWorks,Medium,213.35,50,2178.7,967.9,2020,861430.83
+306,Avionics Module,F-15,Titanium,Skyline Systems,Low,608.26,53,303.0,1329.3,2025,426276.47
+307,Hydraulic Pump,KC-46,Steel,Vector Manufacturing,Low,629.25,92,2091.6,1736.7,2023,453508.02
+308,Radar Assembly,F/A-18,Titanium,Vector Manufacturing,Low,297.82,27,,1529.9,2024,1278598.18
+309,Hydraulic Pump,KC-46,Aluminum,Precision Dynamics,Medium,1139.33,35,1074.2,1126.3,2019,382541.58
+310,Avionics Module,T-7A,Steel,Precision Dynamics,Low,495.67,99,2139.9,1058.9,2025,470712.71
+311,Radar Assembly,F/A-18,Aluminum,Skyline Systems,High,891.7,43,504.1,1093.7,2025,671704.39
+312,Control Unit,F-15,Aluminum,Skyline Systems,High,783.28,131,2544.0,990.4,2019,685976.18
+313,Avionics Module,T-7A,Steel,Vector Manufacturing,Medium,1318.59,130,,125.7,2021,567216.92
+314,Hydraulic Pump,F/A-18,Steel,AeroWorks,Medium,200.58,46,492.0,1263.0,2024,306554.92
+315,Hydraulic Pump,F-15,Composite,AeroWorks,Medium,189.11,84,2087.9,1295.1,2025,543935.14
+316,Radar Assembly,KC-46,Aluminum,Precision Dynamics,Low,464.47,50,1537.3,932.2,2024,457968.78
+317,Control Unit,F/A-18,Aluminum,Precision Dynamics,Medium,658.2,52,1613.2,1569.3,2022,559877.12
+318,Control Unit,F-15,Composite,Precision Dynamics,Low,461.84,100,2131.2,1216.9,2020,474704.97
+319,Landing Gear Component,F/A-18,Aluminum,Vector Manufacturing,Low,1149.52,44,1486.7,665.5,2026,355846.05
+320,Control Unit,F/A-18,Aluminum,AeroWorks,Medium,382.99,23,1817.0,55.1,2025,293865.43
+321,Hydraulic Pump,KC-46,Aluminum,Vector Manufacturing,Low,145.47,39,723.5,125.3,2026,96358.9
+322,Avionics Module,T-7A,Titanium,Skyline Systems,Medium,632.42,139,1160.4,646.2,2020,572921.4
+323,Radar Assembly,F-15,Composite,Skyline Systems,Medium,1164.6,39,2601.1,842.5,2021,1209538.11
+324,Landing Gear Component,F15,Steel,SKYLINE_SYSTEMS,High,1278.83,55,365.3,317.0,2020,331303.62
+325,Landing Gear Component,T-7A,Steel,AeroWorks,Medium,1105.35,94,1808.8,357.0,2026,471402.94
+326,Hydraulic Pump,F-15,Aluminum,Skyline Systems,High,845.67,16,585.5,429.8,2025,255792.38
+327,Hydraulic Pump,F/A-18,Titanium,AeroWorks,Medium,1091.8,41,2545.8,1409.3,2019,886977.71
+328,Avionics Module,F-15,Titanium,Skyline Systems,High,1028.46,27,1754.0,1392.9,2020,1041753.12
+329,Avionics Module,F-15,Aluminum,Skyline Systems,Medium,366.86,138,1233.0,701.6,2022,317185.55
+330,Radar Assembly,KC-46,Aluminum,Skyline Systems,Low,835.12,139,779.5,326.8,2021,219141.32
+331,Radar Assembly,F-15,Aluminum,Precision Dynamics,High,1160.5,113,1333.1,217.4,2022,525037.64
+332,Actuator,F-15,Aluminum,Precision Dynamics,Medium,489.34,37,2874.5,175.1,2021,323541.63
+333,Hydraulic Pump,KC-46,Steel,Precision Dynamics,Low,987.88,92,1547.3,716.5,2024,292064.92
+334,Control Unit,F-15,Steel,AeroWorks,Low,732.59,99,1429.7,101.1,2026,235044.41
+335,Actuator,KC-46,Aluminum,Skyline Systems,Medium,764.68,130,2249.0,613.9,2026,323475.23
+336,Control Unit,F-15,Titanium,AeroWorks,Medium,153.28,24,1162.0,1731.5,2022,825533.77
+337,Landing Gear Component,F-15,Steel,Precision Dynamics,Medium,1006.0,110,1305.2,923.4,2025,436184.67
+338,Hydraulic Pump,F-15,Steel,Skyline Systems,High,1301.22,29,1037.4,1484.3,2024,685200.05
+339,Hydraulic Pump,T-7A,Composite,AeroWorks,Medium,229.32,85,486.7,250.1,2019,152532.29
+340,Landing Gear Component,T-7A,Titanium,Vector Manufacturing,Medium,561.84,132,2152.9,497.2,2025,696222.3
+341,Radar Assembly,F/A-18,Composite,Precision Dynamics,Medium,92.03,10,2624.2,1704.9,2021,1339283.2
+342,Hydraulic Pump,F-15,Aluminum,AeroWorks,High,63.86,23,2720.6,702.7,2023,528102.32
+343,Radar Assembly,F-15,Titanium,Skyline Systems,Low,1484.69,122,2647.2,1174.2,2024,1080027.15
+344,Radar Assembly,T-7A,Aluminum,Skyline Systems,Low,750.34,3,1377.3,1757.5,2026,695154.29
+345,Landing Gear Component,F-15,Titanium,Skyline Systems,Medium,546.17,103,880.8,1000.4,2026,479429.99
+346,Hydraulic Pump,T-7A,Titanium,Vector Manufacturing,Medium,426.82,75,1928.3,563.5,2025,523511.81
+347,Landing Gear Component,T-7A,Aluminum,Precision Dynamics,High,1470.42,52,2865.9,966.9,2022,871483.48
+348,Landing Gear Component,KC-46,Steel,Vector Manufacturing,Medium,393.33,129,2192.1,117.3,2021,365963.84
+349,Hydraulic Pump,F/A-18,Aluminum,Precision Dynamics,High,1094.05,127,1504.8,220.0,2021,312843.16
+350,Avionics Module,F-15,Aluminum,Skyline Systems,Medium,439.96,49,2078.9,32.8,2026,304597.37
+351,Radar Assembly,F/A-18,Aluminum,AeroWorks,Low,124.32,1,2326.7,1593.9,2019,735970.91
+352,Avionics Module,KC-46,Titanium,Skyline Systems,Low,1031.25,20,2761.0,1214.9,2022,1124883.46
+353,Hydraulic Pump,T-7A,Aluminum,Precision Dynamics,Low,22.41,16,2299.1,551.0,2024,252332.93
+354,Actuator,T-7A,Titanium,Skyline Systems,Medium,1020.11,147,1322.2,413.7,2018,433078.75
+355,Landing Gear Component,F/A-18,Aluminum,Vector Manufacturing,Medium,390.56,89,849.9,1235.9,2023,374393.16
+356,Landing Gear Component,F-15,Steel,Vector Manufacturing,Medium,1124.23,101,1519.6,1656.8,2020,664026.68
+357,Avionics Module,F 15,Composite,Vector Manufacturing,Medium,1159.23,35,1011.4,552.5,2020,527032.78
+358,Landing Gear Component,KC-46,Titanium,AeroWorks,Medium,1091.68,127,2830.6,592.4,2023,819665.0
+359,Avionics Module,KC-46,Steel,AeroWorks,Medium,56.24,108,1543.6,1540.5,2018,549582.45
+360,Control Unit,KC-46,Composite,Vector Manufacturing,Medium,1061.53,113,1437.3,1610.2,2019,723748.14
+361,Landing Gear Component,F/A-18,Composite,Precision Dynamics,Medium,1485.42,70,1070.7,1647.0,2022,792903.18
+362,Landing Gear Component,F/A-18,Steel,AeroWorks,Medium,379.09,105,1932.6,541.8,2023,403506.97
+363,Hydraulic Pump,F-15,Composite,Precision Dynamics,Medium,425.87,82,1579.4,234.2,2018,299185.18
+364,Landing Gear Component,KC-46,Composite,Vector Manufacturing,Medium,1224.02,58,422.0,803.2,2021,458081.43
+365,Avionics Module,T-7A,Steel,Precision Dynamics,Medium,257.39,89,2612.9,546.5,2020,565775.3
+366,Radar Assembly,F/A-18,Titanium,AeroWorks,Medium,997.66,49,1102.7,1593.3,2022,1178383.23
+367,Actuator,KC-46,Aluminum,Skyline Systems,Medium,1137.44,142,1320.4,85.2,2020,223064.79
+368,Hydraulic Pump,T-7A,Aluminum,AeroWorks,Medium,75.0,107,648.8,1148.3,2018,256892.03
+369,Avionics Module,KC-46,Titanium,Precision Dynamics,Low,839.57,111,1678.1,1633.0,2022,732847.78
+370,Control Unit,KC-46,Titanium,AeroWorks,Medium,872.3,107,2118.1,1758.5,2025,1078709.03
+371,Actuator,F-15,Titanium,Skyline Systems,High,469.1,67,2648.2,1177.2,2023,943095.21
+372,Radar Assembly,F/A-18,Steel,Precision Dynamics,Low,1316.99,142,192.8,1710.9,2021,549475.07
+373,Actuator,T-7A,Steel,Vector Manufacturing,High,260.87,31,2921.1,154.7,2022,601452.38
+374,Actuator,KC-46,Composite,Precision Dynamics,Low,559.01,85,2123.3,659.5,2019,374360.21
+375,Landing Gear Component,F-15,Aluminum,AeroWorks,Medium,1276.03,11,881.5,35.5,2020,307978.92
+376,Avionics Module,F 15,Aluminum,AeroWorks,Medium,302.15,44,645.2,1766.5,2021,488897.26
+377,Control Unit,T-7A,Steel,AeroWorks,Low,1235.63,86,,1626.9,2023,408770.53
+378,Control Unit,KC-46,Composite,Precision Dynamics,High,137.02,73,2632.1,69.9,2022,607853.04
+379,Actuator,F-15,Composite,AeroWorks,Medium,744.06,141,902.5,52.3,2026,225928.08
+380,Hydraulic Pump,T-7A,Composite,Precision Dynamics,High,131.49,92,1410.0,673.2,2023,479028.04
+381,Avionics Module,F/A-18,Composite,Vector Manufacturing,Medium,1023.3,62,2129.0,480.2,2018,641507.13
+382,Landing Gear Component,F-15,Aluminum,Vector Manufacturing,High,1190.09,64,2621.1,1527.5,2022,915624.68
+383,Landing Gear Component,T-7A,Titanium,Skyline Systems,High,1277.79,92,1989.4,305.7,2023,886100.52
+384,Hydraulic Pump,F/A-18,Aluminum,Vector Manufacturing,Medium,1472.27,118,2269.2,1427.4,2018,513234.77
+385,Avionics Module,T-7A,Steel,Vector Manufacturing,Low,1014.58,42,553.0,1006.9,2021,425465.16
+386,Avionics Module,F/A-18,Composite,Skyline Systems,Medium,1158.21,88,2637.1,691.8,2025,846787.18
+387,Avionics Module,KC-46,Aluminum,Vector Manufacturing,Medium,768.52,86,856.1,279.4,2021,241340.0
+388,Control Unit,F-15,Steel,AeroWorks,High,1370.85,2,420.0,1795.9,2022,868308.66
+389,Landing Gear Component,KC-46,Aluminum,Vector Manufacturing,Medium,972.76,137,2929.7,1120.0,2019,605010.2
+390,Avionics Module,F-15,Aluminum,Precision Dynamics,Medium,1327.66,85,636.9,802.1,2018,391847.86
+391,Control Unit,T-7A,Aluminum,Skyline Systems,Low,368.47,37,444.5,680.6,2020,148600.6
+392,Hydraulic Pump,F/A-18,Aluminum,Vector Manufacturing,Medium,755.17,95,1893.0,1632.2,2024,457935.31
+393,Actuator,F 15,Composite,Precision Dynamics,High,1100.13,101,983.8,1481.7,2026,708147.91
+394,Radar Assembly,F-15,Titanium,AeroWorks,Low,320.03,137,434.7,1463.9,2023,619892.82
+395,Control Unit,T-7A,Composite,Precision Dynamics,Medium,332.78,6,1819.3,1116.8,2025,654270.07
+396,Landing Gear Component,F-15,Steel,Precision Dynamics,High,1467.5,62,2286.6,1600.6,2023,986940.92
+397,Avionics Module,T-7A,Aluminum,Vector Manufacturing,Low,663.22,27,2387.9,552.7,2023,459689.9
+398,Hydraulic Pump,T-7A,Aluminum,Vector Manufacturing,Low,289.09,86,500.3,1272.6,2021,191277.35
+399,Hydraulic Pump,KC-46,Composite,Skyline Systems,Medium,510.57,75,1688.3,739.9,2018,448880.41
+400,Hydraulic Pump,T-7A,Aluminum,Vector Manufacturing,Medium,608.12,71,2448.5,1088.0,2021,503700.57
+401,Landing Gear Component,F/A-18,Composite,Precision Dynamics,Low,942.17,147,516.8,1796.7,2025,466162.18
+402,Control Unit,T-7A,Aluminum,Precision Dynamics,High,1386.06,80,654.7,1772.5,2022,527423.83
+403,Hydraulic Pump,KC-46,Steel,Vector Manufacturing,Medium,1480.15,62,47.1,932.5,2024,269881.58
+404,Landing Gear Component,F15,Composite,Skyline Systems,High,984.51,11,1592.9,1041.5,2018,962538.59
+405,Actuator,F-15,Aluminum,Skyline Systems,High,1055.89,44,616.3,1617.2,2019,419485.66
+406,Radar Assembly,KC-46,Aluminum,Precision Dynamics,High,496.31,134,2183.8,1774.4,2020,980593.87
+407,Actuator,F-15,Composite,Skyline Systems,Medium,1288.59,68,2888.2,1405.9,2021,737404.91
+408,Avionics Module,T-7A,Aluminum,VECTOR_MANUFACTURING,Medium,342.34,136,657.9,136.0,2026,161951.76
+409,Landing Gear Component,F-15,Titanium,Precision Dynamics,Medium,177.44,80,1961.3,594.3,2022,706915.08
+410,Avionics Module,F-15,Titanium,AeroWorks,Low,1460.42,82,667.0,1615.9,2023,638851.21
+411,Hydraulic Pump,KC-46,Aluminum,AeroWorks,Medium,1298.93,65,93.3,1387.7,2023,323185.79
+412,Hydraulic Pump,F-15,Steel,AeroWorks,Low,469.39,83,2285.3,1341.2,2021,395972.33
+413,Hydraulic Pump,T-7A,Steel,Precision Dynamics,Medium,1019.25,10,1324.7,1208.9,2026,503487.04
+414,Avionics Module,T-7A,Titanium,Skyline Systems,Low,711.19,9,2842.5,759.2,2020,1039948.24
+415,Avionics Module,F-15,Composite,Vector Manufacturing,Medium,498.23,71,1621.5,737.8,2018,557687.93
+416,Control Unit,F-15,Aluminum,AeroWorks,Low,444.43,90,506.1,1459.9,2024,257121.0
+417,Landing Gear Component,KC-46,Aluminum,Vector Manufacturing,Medium,221.32,83,1371.3,542.9,2023,262516.85
+418,Avionics Module,T-7A,Steel,Skyline Systems,High,832.99,64,640.6,1239.0,2020,657527.78
+419,Hydraulic Pump,F-15,Composite,AeroWorks,Low,680.96,44,2639.0,1312.7,2025,462556.65
+420,Radar Assembly,KC-46,Aluminum,Precision Dynamics,High,778.04,106,2085.1,1523.3,2019,924950.82
+421,Landing Gear Component,F/A-18,Aluminum,Precision Dynamics,High,338.73,91,1050.1,589.4,2020,328495.99
+422,Control Unit,F15,Titanium,Vector Manufacturing,Medium,1409.14,8,1602.3,1340.6,2019,966728.02
+423,Control Unit,KC-46,Composite,Vector Manufacturing,Medium,965.11,68,2021.7,209.6,2019,563143.39
+424,Radar Assembly,F-15,Aluminum,VECTOR_MANUFACTURING,Medium,1351.41,106,2357.3,265.7,2024,652112.51
+425,Actuator,T-7A,Titanium,Skyline Systems,Low,181.72,117,277.2,762.9,2024,161321.9
+426,Hydraulic Pump,f-15,Steel,Precision Dynamics,Medium,941.82,43,106.7,118.3,2023,147703.67
+427,Landing Gear Component,T-7A,Titanium,Precision Dynamics,Low,1277.2,138,378.8,1706.9,2025,507682.64
+428,Control Unit,T-7A,Aluminum,Vector Manufacturing,High,509.76,98,1209.2,1625.4,2018,617025.75
+429,Avionics Module,F15,Aluminum,AeroWorks,High,308.81,66,1421.5,107.1,2023,327545.05
+430,Control Unit,F-15,Titanium,Precision Dynamics,High,412.23,94,443.9,1512.2,2019,656868.53
+431,Avionics Module,T-7A,Titanium,AeroWorks,Medium,423.94,130,1257.0,925.8,2026,584823.07
+432,Control Unit,KC-46,Composite,Precision Dynamics,Medium,681.85,34,1347.2,1269.5,2023,657497.38
+433,Control Unit,F-15,Steel,Precision Dynamics,High,502.43,23,362.9,1598.7,2024,579895.18
+434,Avionics Module,KC-46,Steel,AeroWorks,Low,421.49,66,2753.3,1047.0,2023,534752.02
+435,Actuator,F/A-18,Composite,Precision Dynamics,Low,979.8,13,1813.5,227.1,2021,361247.81
+436,Avionics Module,T-7A,Titanium,Vector Manufacturing,Medium,98.49,125,1190.1,24.6,2024,263579.39
+437,Radar Assembly,F-15,Titanium,Skyline Systems,Medium,523.74,145,1540.4,904.5,2025,745872.35
+438,Landing Gear Component,T-7A,Composite,Vector Manufacturing,Medium,1040.83,91,970.0,1709.6,2019,647434.14
+439,Avionics Module,F-15,Aluminum,Vector Manufacturing,Low,,146,2568.8,1039.3,2025,395596.81
+440,Actuator,F/A-18,Steel,Vector Manufacturing,Medium,346.97,11,1742.0,683.8,2024,374805.37
+441,Landing Gear Component,T-7A,Steel,Precision Dynamics,Medium,316.99,95,1504.9,75.0,2018,268976.05
+442,Hydraulic Pump,F-15,Aluminum,Vector Manufacturing,Low,21.37,66,2736.2,1648.7,2026,436757.12
+443,Avionics Module,F/A-18,Titanium,Vector Manufacturing,Low,721.18,42,2520.4,602.3,2019,870777.0
+444,Actuator,T-7A,Aluminum,Vector Manufacturing,Medium,77.66,47,,1274.5,2023,374039.19
+445,Radar Assembly,F-15,Aluminum,Precision Dynamics,High,423.95,82,707.8,1255.7,2019,592766.64
+446,Radar Assembly,F/A-18,Titanium,AeroWorks,Medium,1492.31,96,493.2,471.9,2019,592321.25
+447,Hydraulic Pump,F/A-18,Aluminum,Skyline Systems,Medium,1379.23,25,2082.7,133.5,2023,415376.47
+448,Landing Gear Component,T-7A,Steel,Vector Manufacturing,High,338.31,92,1427.2,705.3,2024,502061.17
+449,Radar Assembly,KC-46,Composite,Vector Manufacturing,Medium,478.8,139,2063.8,584.5,2024,707116.36
+450,Hydraulic Pump,KC-46,Composite,Skyline Systems,High,706.28,2,2291.5,1266.5,2021,1010814.64
+451,Landing Gear Component,F-15,Aluminum,AeroWorks,Medium,1269.73,131,914.1,1479.2,2025,434541.66
+452,Landing Gear Component,F-15,Aluminum,Precision Dynamics,Medium,1207.92,91,882.6,416.0,2018,302105.83
+453,Actuator,F-15,Aluminum,Skyline Systems,Low,206.84,51,1492.9,960.3,2025,213249.76
+454,Avionics Module,T-7A,Aluminum,Skyline Systems,Low,204.18,110,849.7,92.3,2020,125282.92
+455,Radar Assembly,F-15,Composite,Precision Dynamics,High,636.76,93,2015.2,401.4,2023,879063.58
+456,Radar Assembly,F-15,Titanium,Precision Dynamics,High,1307.74,115,2250.3,1375.9,2026,1638473.71
+457,Avionics Module,KC-46,Aluminum,AeroWorks,High,1325.49,13,1437.2,1432.2,2020,845358.23
+458,Radar Assembly,KC-46,Composite,Precision Dynamics,High,178.9,9,2182.4,1402.0,2021,1418339.97
+459,Landing Gear Component,KC-46,Titanium,Skyline Systems,Low,,96,1550.9,273.5,2025,456517.57
+460,Avionics Module,F/A-18,Aluminum,AeroWorks,High,,46,2150.1,1000.8,2025,865010.95
+461,Control Unit,T-7A,Aluminum,Vector Manufacturing,Medium,1035.47,36,705.9,772.4,2020,363512.72
+462,Avionics Module,T-7A,Steel,AeroWorks,High,1376.32,63,2227.0,1784.8,2022,1116555.84
+463,Control Unit,F-15,Steel,Skyline Systems,Low,693.06,109,2156.8,1184.2,2020,477151.05
+464,Actuator,T-7A,Aluminum,Precision Dynamics,Medium,142.96,27,829.2,1684.7,2022,375201.95
+465,Avionics Module,T-7A,Composite,Vector Manufacturing,High,877.3,146,1685.7,278.7,2021,588710.36
+466,Landing Gear Component,F/A-18,Composite,Vector Manufacturing,High,624.6,63,2571.7,822.6,2018,872430.28
+467,Avionics Module,KC-46,Composite,Skyline Systems,Medium,1220.13,23,778.6,1393.5,2026,751594.69
+468,Radar Assembly,T-7A,Aluminum,Skyline Systems,Medium,523.71,11,2218.5,674.8,2023,714061.04
+469,Hydraulic Pump,T-7A,Aluminum,Skyline Systems,Medium,1314.85,128,2863.7,1145.9,2022,475606.93
+470,Landing Gear Component,T-7A,Composite,Skyline Systems,High,425.08,17,2604.1,930.8,2018,1006473.98
+471,Control Unit,KC-46,Aluminum,AeroWorks,Medium,253.13,63,1228.5,1785.6,2018,497396.22
+472,Control Unit,T-7A,Steel,Precision Dynamics,Medium,473.59,100,1837.3,329.5,2022,353219.1
+473,Actuator,F/A-18,Steel,AeroWorks,Medium,71.68,77,2975.6,1684.9,2023,686953.12
+474,Actuator,KC-46,Aluminum,Precision Dynamics,Medium,436.24,40,1722.6,734.8,2020,294335.96
+475,Radar Assembly,T-7A,Steel,Skyline Systems,Medium,996.97,17,380.5,853.0,2024,580706.81
+476,Control Unit,KC-46,Composite,AeroWorks,Medium,230.58,106,174.5,960.9,2021,230793.49
+477,Landing Gear Component,f-15,Steel,AeroWorks,High,184.82,74,2379.3,492.4,2018,501871.78
+478,Avionics Module,F/A-18,Titanium,VECTOR_MANUFACTURING,High,215.93,8,1293.9,1735.3,2022,1240942.24
+479,Radar Assembly,KC-46,Composite,Precision Dynamics,High,134.78,27,770.6,1642.4,2019,920618.35
+480,Avionics Module,T-7A,Titanium,AeroWorks,Medium,1314.46,84,1069.1,1751.8,2018,971992.42
+481,Hydraulic Pump,KC-46,Steel,Skyline Systems,Medium,1417.29,26,2281.8,1794.5,2019,772755.41
+482,Control Unit,F-15,Composite,Skyline Systems,Medium,88.91,59,1417.1,1212.2,2020,540183.71
+483,Hydraulic Pump,F-15,Steel,Vector Manufacturing,High,1144.91,19,2610.8,824.0,2022,750310.95
+484,Control Unit,KC-46,Aluminum,Vector Manufacturing,Medium,1110.98,119,2215.4,1534.3,2026,610859.52
+485,Actuator,F/A-18,Aluminum,Vector Manufacturing,Medium,1495.43,94,2923.1,62.4,2019,394909.62
+486,Hydraulic Pump,T-7A,Aluminum,Skyline Systems,Medium,534.85,117,2670.0,1505.2,2018,561321.51
+487,Actuator,F/A-18,Titanium,Precision Dynamics,Medium,442.55,8,793.5,905.2,2019,439783.08
+488,Radar Assembly,F/A-18,Titanium,Vector Manufacturing,Medium,690.56,56,1990.8,1218.3,2020,1100637.21
+489,Control Unit,KC-46,Steel,Precision Dynamics,Low,1287.73,40,100.8,685.8,2019,205420.15
+490,Radar Assembly,F-15,Titanium,Precision Dynamics,Medium,1098.32,93,2973.7,676.1,2020,1240436.93
+491,Landing Gear Component,KC-46,Steel,Vector Manufacturing,Medium,718.0,123,812.6,76.5,2026,181390.53
+492,Landing Gear Component,KC-46,Composite,Vector Manufacturing,Low,381.95,34,2007.8,774.3,2021,460546.5
+493,Control Unit,T-7A,Aluminum,Precision Dynamics,High,1095.98,115,2553.5,746.9,2023,677112.59
+494,Radar Assembly,F/A-18,Steel,Skyline Systems,Medium,1284.7,87,515.0,420.1,2024,328375.28
+495,Hydraulic Pump,F-15,Steel,Vector Manufacturing,Low,611.93,123,2549.7,460.2,2019,377529.26
+496,Actuator,F15,Titanium,Vector Manufacturing,High,1009.51,13,76.2,1059.8,2020,549336.48
+497,Avionics Module,F/A-18,Aluminum,AeroWorks,Medium,612.31,148,1348.3,585.6,2021,336657.89
+498,Actuator,F-15,Steel,Skyline Systems,High,728.17,65,1437.2,1497.8,2022,558432.83
+499,Landing Gear Component,F/A-18,Composite,AeroWorks,Medium,796.87,42,1147.3,218.3,2018,412122.1
+500,Actuator,KC-46,Steel,VECTOR_MANUFACTURING,High,1168.07,28,1775.7,1048.2,2023,666393.81
+501,Avionics Module,F/A-18,Composite,AeroWorks,Medium,1466.71,147,2747.9,304.9,2020,735723.02
+502,Radar Assembly,F-15,Composite,Vector Manufacturing,Medium,677.66,132,1007.9,960.3,2020,633212.34
+503,Landing Gear Component,T-7A,Titanium,AeroWorks,Low,526.63,20,1754.6,1003.5,2023,566053.23
+504,Landing Gear Component,F-15,Steel,Precision Dynamics,Medium,572.91,67,2637.3,1163.3,2026,598903.6
+505,Hydraulic Pump,KC-46,Titanium,AEROWORKS,Medium,218.16,110,2328.1,780.8,2025,540034.67
+506,Actuator,KC-46,Composite,Vector Manufacturing,Medium,459.47,89,160.6,926.9,2026,246678.01
+507,Radar Assembly,KC-46,Aluminum,Precision Dynamics,Medium,147.94,29,2830.7,342.1,2021,629361.61
+508,Hydraulic Pump,KC-46,Titanium,Skyline Systems,High,653.28,54,178.1,844.2,2019,456184.43
+509,Hydraulic Pump,f-15,Composite,AeroWorks,Medium,267.69,55,1782.7,684.0,2019,419622.63
+510,Hydraulic Pump,F-15,Aluminum,Precision Dynamics,Medium,532.68,44,1743.0,1205.7,2021,446970.88
+511,Landing Gear Component,F/A-18,Steel,VECTOR_MANUFACTURING,High,1194.5,144,2367.7,794.0,2020,762097.93
+512,Control Unit,F/A-18,Titanium,Vector Manufacturing,Medium,383.97,31,479.4,1407.2,2019,536519.95
+513,Landing Gear Component,KC-46,Composite,AeroWorks,High,925.6,106,570.9,778.3,2019,511968.57
+514,Control Unit,T-7A,Composite,Precision Dynamics,High,1353.75,136,2266.2,439.7,2019,800300.47
+515,Landing Gear Component,T-7A,Aluminum,Precision Dynamics,High,859.06,119,482.5,507.2,2023,263789.57
+516,Avionics Module,KC-46,Steel,Skyline Systems,High,306.81,120,1429.6,100.6,2022,347154.48
+517,Landing Gear Component,T-7A,Aluminum,Skyline Systems,Medium,530.25,24,2205.7,981.1,2018,546377.19
+518,Avionics Module,F15,Steel,AeroWorks,Low,893.75,20,1967.7,1499.0,2023,645783.74
+519,Actuator,F/A-18,Steel,Vector Manufacturing,Medium,769.78,117,663.4,1389.0,2025,331161.4
+520,Radar Assembly,T-7A,Composite,AeroWorks,High,239.96,112,939.7,799.3,2021,559099.98
+521,Actuator,F-15,Aluminum,Precision Dynamics,Medium,681.26,111,2908.2,369.1,2020,381626.34
+522,Avionics Module,T-7A,Aluminum,Vector Manufacturing,High,823.74,63,1368.1,1557.0,2020,685032.56
+523,Hydraulic Pump,T-7A,Steel,Skyline Systems,Low,415.65,78,171.6,121.1,2021,57704.48
+524,Control Unit,T-7A,Steel,Precision Dynamics,Medium,926.42,3,690.0,730.6,2020,373084.07
+525,Hydraulic Pump,T-7A,Titanium,VECTOR_MANUFACTURING,Medium,123.84,44,1053.6,1544.8,2026,637290.25
+526,Hydraulic Pump,KC-46,Aluminum,Precision Dynamics,Medium,518.18,79,2998.5,719.9,2026,469734.96
+527,Landing Gear Component,KC-46,Aluminum,Skyline Systems,Low,1210.33,19,936.0,229.8,2021,233927.87
+528,Avionics Module,T-7A,Composite,AeroWorks,Low,403.74,20,118.1,493.4,2026,175878.68
+529,Landing Gear Component,F/A-18,Aluminum,AeroWorks,High,915.66,7,1558.2,1088.1,2025,722472.18
+530,Landing Gear Component,F-15,Titanium,Precision Dynamics,Medium,626.84,32,,290.6,2018,211137.44
+531,Radar Assembly,KC-46,Composite,Skyline Systems,Low,488.36,148,851.2,1185.8,2022,530505.28
+532,Avionics Module,KC-46,Aluminum,Vector Manufacturing,Low,1375.87,104,2977.5,799.9,2023,450908.21
+533,Avionics Module,T-7A,Steel,Precision Dynamics,Medium,528.03,142,2125.7,615.2,2021,445638.04
+534,Hydraulic Pump,KC-46,Aluminum,Vector Manufacturing,Low,370.28,39,190.0,448.8,2022,93677.57
+535,Radar Assembly,KC-46,Composite,Skyline Systems,Medium,1365.77,90,1368.1,1485.5,2022,1167904.17
+536,Avionics Module,KC-46,Steel,AeroWorks,High,1124.0,133,548.0,726.1,2024,511718.65
+537,Actuator,T-7A,Composite,Skyline Systems,Low,1029.06,53,403.9,1334.5,2020,370921.59
+538,Avionics Module,F-15,Aluminum,Skyline Systems,Medium,93.31,98,1777.7,803.8,2023,394373.22
+539,Radar Assembly,F-15,Titanium,Precision Dynamics,Low,214.18,104,1536.7,183.5,2020,349414.83
+540,Avionics Module,F-15,Steel,Precision Dynamics,Medium,964.74,125,2238.9,804.1,2026,613474.08
+541,Control Unit,F/A-18,Aluminum,Precision Dynamics,High,329.96,145,2681.2,923.7,2018,591965.19
+542,Avionics Module,T-7A,Aluminum,Skyline Systems,Medium,353.94,92,770.2,835.0,2018,266264.41
+543,Hydraulic Pump,f-15,Aluminum,Skyline Systems,High,1173.13,87,2772.1,1472.9,2018,759662.58
+544,Hydraulic Pump,F-15,Composite,Precision Dynamics,Low,443.17,130,1573.3,1641.3,2021,447339.96
+545,Control Unit,F-15,Steel,Precision Dynamics,Medium,125.95,102,806.2,1420.5,2023,397836.38
+546,Avionics Module,KC-46,Steel,Precision Dynamics,Medium,73.92,54,2543.5,1057.4,2026,561140.84
+547,Actuator,KC-46,Steel,Precision Dynamics,Medium,675.9,94,145.2,983.8,2022,221163.8
+548,Radar Assembly,F/A-18,Titanium,Precision Dynamics,High,933.35,82,1696.1,1167.4,2019,1285458.35
+549,Radar Assembly,KC-46,Titanium,PRECISION_DYNAMICS,Low,1305.95,35,2176.0,532.3,2021,899791.01
+550,Control Unit,T-7A,Titanium,Skyline Systems,High,,77,868.7,1465.1,2019,778645.28
+551,Control Unit,KC-46,Steel,AeroWorks,High,311.08,93,2595.9,1545.2,2022,772638.11
+552,Actuator,KC-46,Aluminum,Skyline Systems,Medium,804.1,135,751.2,495.6,2024,196894.39
+553,Control Unit,T-7A,Composite,AeroWorks,Medium,558.88,87,2526.0,1627.0,2018,840000.18
+554,Hydraulic Pump,F/A-18,Composite,Precision Dynamics,Medium,734.16,25,272.5,1530.7,2024,446460.54
+555,Landing Gear Component,T-7A,Aluminum,Vector Manufacturing,Medium,1387.7,148,513.4,775.6,2020,299452.81
+556,Radar Assembly,F/A-18,Steel,Vector Manufacturing,High,826.44,87,1167.7,1638.0,2024,944627.04
+557,Control Unit,F/A-18,Aluminum,Skyline Systems,Medium,634.38,43,2568.0,234.4,2025,412614.38
+558,Landing Gear Component,T-7A,Composite,Skyline Systems,High,1484.37,113,468.0,69.8,2024,360885.41
+559,Control Unit,T-7A,Composite,AeroWorks,Medium,116.52,58,2631.3,639.2,2024,621604.98
+560,Landing Gear Component,T-7A,Composite,Precision Dynamics,Medium,1399.53,56,720.0,1026.5,2024,551289.12
+561,Radar Assembly,F/A-18,Aluminum,Skyline Systems,Medium,762.46,126,1379.4,645.6,2019,505403.86
+562,Avionics Module,F/A-18,Aluminum,Vector Manufacturing,Medium,765.56,130,,1696.9,2019,527124.1
+563,Actuator,F-15,Aluminum,Skyline Systems,High,1384.51,79,389.7,473.4,2021,256927.83
+564,Hydraulic Pump,T-7A,Aluminum,Vector Manufacturing,Low,770.84,56,2835.2,520.6,2023,370969.64
+565,Landing Gear Component,T-7A,Aluminum,Precision Dynamics,High,668.84,129,1337.0,1150.0,2023,478052.92
+566,Hydraulic Pump,KC-46,Aluminum,AeroWorks,High,,26,2083.4,26.9,2024,356861.08
+567,Hydraulic Pump,T-7A,Composite,AeroWorks,High,995.05,112,1742.8,1315.1,2020,750963.4
+568,Hydraulic Pump,F/A-18,Aluminum,Skyline Systems,Medium,863.07,88,1525.1,691.9,2025,290159.7
+569,Radar Assembly,F-15,Aluminum,Skyline Systems,High,337.23,128,1865.1,1760.4,2022,939267.2
+570,Radar Assembly,F-15,Composite,Precision Dynamics,Medium,1069.93,63,2699.1,1250.7,2020,1197907.88
+571,Landing Gear Component,F/A-18,Steel,Vector Manufacturing,High,973.25,124,2110.0,112.9,2024,517991.88
+572,Actuator,F/A-18,Steel,Skyline Systems,Low,608.05,3,1616.1,184.9,2019,239317.67
+573,Hydraulic Pump,F/A-18,Steel,Precision Dynamics,Medium,26.51,113,1949.8,176.9,2021,320217.42
+574,Avionics Module,F/A-18,Composite,AeroWorks,Medium,680.94,11,1834.9,1715.7,2025,957107.23
+575,Avionics Module,KC-46,Steel,Skyline Systems,Medium,28.97,96,1322.0,1237.6,2024,378198.62
+576,Actuator,F-15,Titanium,Skyline Systems,Medium,131.0,30,1889.3,781.1,2020,487093.11
+577,Landing Gear Component,F/A-18,Steel,AeroWorks,High,657.3,144,1353.0,376.9,2019,443441.92
+578,Radar Assembly,F-15,Titanium,Precision Dynamics,Medium,141.24,115,2282.5,1575.1,2018,1308502.49
+579,Landing Gear Component,F/A-18,Aluminum,Precision Dynamics,Medium,427.98,16,2908.0,378.8,2018,507275.41
+580,Avionics Module,T-7A,Titanium,Skyline Systems,Low,990.13,133,,1277.9,2025,1012275.91
+581,Avionics Module,F-15,Aluminum,AeroWorks,High,476.75,38,2469.4,1378.7,2025,938566.39
+582,Landing Gear Component,F/A-18,Steel,Vector Manufacturing,High,1496.52,82,1821.2,544.5,2022,667734.73
+583,Avionics Module,F-15,Aluminum,Precision Dynamics,Medium,1376.13,13,,918.7,2023,686903.69
+584,Avionics Module,KC-46,Aluminum,Precision Dynamics,Medium,886.26,16,567.0,416.9,2020,279345.3
+585,Actuator,T-7A,Aluminum,AeroWorks,High,1451.08,36,1457.9,694.5,2019,523465.14
+586,Landing Gear Component,F-15,Composite,Vector Manufacturing,High,1304.67,80,801.6,1737.9,2018,951395.52
+587,Control Unit,F-15,Aluminum,AeroWorks,Medium,491.97,81,50.3,1253.8,2024,237466.17
+588,Avionics Module,F-15,Steel,Vector Manufacturing,Medium,1129.4,128,2901.5,1527.0,2018,856081.65
+589,Landing Gear Component,F/A-18,Composite,Precision Dynamics,High,222.51,25,2597.0,982.3,2018,1192907.52
+590,Landing Gear Component,KC-46,Aluminum,Vector Manufacturing,Medium,1033.14,112,1560.5,445.5,2025,361064.86
+591,Control Unit,T-7A,Steel,AeroWorks,High,746.8,1,792.3,1288.9,2023,680453.12
+592,Landing Gear Component,KC-46,Aluminum,AeroWorks,Medium,44.9,44,2091.2,911.0,2022,473804.2
+593,Hydraulic Pump,F/A-18,Aluminum,Vector Manufacturing,High,425.86,27,1327.0,334.8,2019,322945.71
+594,Landing Gear Component,F/A-18,Steel,Vector Manufacturing,Low,1433.97,19,2417.9,754.1,2019,594251.39
+595,Hydraulic Pump,F/A-18,Composite,Skyline Systems,Low,487.43,88,2998.6,1150.0,2022,613574.91
+596,Control Unit,F-15,Aluminum,AeroWorks,High,288.55,135,1073.3,1328.9,2021,479952.37
+597,Radar Assembly,KC-46,Steel,Vector Manufacturing,High,297.55,100,763.4,452.9,2022,381220.1
+598,Control Unit,F-15,Aluminum,Precision Dynamics,High,729.24,128,831.5,1579.3,2019,486927.12
+599,Radar Assembly,F/A-18,Steel,Vector Manufacturing,High,1267.12,89,316.3,695.6,2020,540628.12
+600,Radar Assembly,T-7A,Steel,Vector Manufacturing,Medium,1141.84,9,1206.4,502.6,2019,597321.77
+601,Radar Assembly,F-15,Steel,Vector Manufacturing,Medium,666.54,52,91.6,367.3,2021,212352.9
+602,Control Unit,F/A-18,Steel,Skyline Systems,Low,328.92,123,378.6,1451.4,2020,330357.19
+603,Control Unit,F/A-18,Aluminum,Skyline Systems,Medium,88.18,7,844.2,650.4,2020,217761.96
+604,Avionics Module,F/A-18,Steel,Skyline Systems,Low,704.69,15,513.2,880.5,2022,338529.93
+605,Control Unit,F-15,Steel,AeroWorks,High,1225.87,125,2207.2,416.6,2022,585866.12
+606,Radar Assembly,F-15,Steel,Precision Dynamics,Low,1099.93,10,352.6,1241.2,2019,500178.04
+607,Hydraulic Pump,F-15,Aluminum,Skyline Systems,Low,624.73,143,2603.3,1410.2,2024,485042.37
+608,Radar Assembly,F/A-18,Titanium,VECTOR_MANUFACTURING,Low,900.16,114,694.5,624.2,2021,426567.2
+609,Landing Gear Component,F-15,Titanium,Skyline Systems,Low,665.64,100,361.4,1702.2,2021,467959.62
+610,Landing Gear Component,F 15,Aluminum,Skyline Systems,Low,876.94,80,69.9,74.5,2022,82636.57
+611,Landing Gear Component,F-15,Aluminum,AeroWorks,Medium,785.91,14,2157.0,256.6,2019,414613.6
+612,Actuator,T-7A,Titanium,Precision Dynamics,Medium,1027.83,62,799.6,1068.0,2021,552102.78
+613,Control Unit,T-7A,Steel,Skyline Systems,Medium,771.41,121,1548.1,1268.5,2023,486944.52
+614,Actuator,F/A-18,Aluminum,Vector Manufacturing,High,1412.1,135,370.4,466.2,2019,265511.81
+615,Control Unit,KC-46,Composite,Precision Dynamics,Medium,653.48,67,2956.5,1006.2,2023,746602.94
+616,Radar Assembly,F-15,Titanium,AeroWorks,Medium,43.56,126,411.1,586.7,2018,275580.82
+617,Hydraulic Pump,F 15,Steel,Precision Dynamics,Medium,369.83,116,1259.3,1006.3,2023,329644.5
+618,Hydraulic Pump,F/A-18,Titanium,AeroWorks,Low,760.9,9,2560.9,1193.6,2018,664414.94
+619,Avionics Module,F-15,Titanium,Skyline Systems,Medium,820.05,93,764.9,1751.6,2019,907397.49
+620,Avionics Module,F/A-18,Steel,Skyline Systems,High,837.53,92,830.2,831.1,2021,439074.32
+621,Actuator,F/A-18,Composite,Vector Manufacturing,Medium,1077.54,81,2433.2,1173.8,2023,621372.62
+622,Actuator,KC-46,Titanium,Vector Manufacturing,Medium,426.48,116,849.1,1048.9,2024,422180.07
+623,Avionics Module,F/A-18,Titanium,AeroWorks,Medium,1004.06,133,48.5,585.2,2022,322151.35
+624,Actuator,KC-46,Steel,AeroWorks,High,1061.97,83,1306.6,470.5,2019,353753.64
+625,Radar Assembly,KC-46,Steel,Precision Dynamics,Medium,628.7,48,77.1,1778.4,2021,689716.28
+626,Hydraulic Pump,KC-46,Aluminum,AeroWorks,Medium,615.21,147,2733.0,388.2,2025,347715.73
+627,Actuator,F-15,Titanium,Vector Manufacturing,High,284.81,144,1939.8,1426.7,2018,815152.94
+628,Actuator,KC-46,Titanium,AeroWorks,Medium,632.7,103,1765.7,280.9,2024,410985.53
+629,Radar Assembly,T-7A,Composite,AeroWorks,Medium,1184.49,96,636.7,1451.7,2021,820042.08
+630,Actuator,KC-46,Titanium,Vector Manufacturing,Low,1365.28,16,2111.8,350.6,2018,565021.89
+631,Control Unit,F/A-18,Titanium,Vector Manufacturing,Low,898.55,60,2044.7,1741.5,2024,783159.74
+632,Hydraulic Pump,KC-46,Composite,AeroWorks,High,463.07,30,219.0,1241.1,2018,451509.44
+633,Actuator,T-7A,Titanium,Precision Dynamics,Medium,1029.79,77,2647.3,180.4,2021,603781.81
+634,Actuator,F-15,Aluminum,Skyline Systems,Medium,1115.42,124,1755.1,1253.9,2019,436251.34
+635,Hydraulic Pump,F/A-18,Aluminum,Skyline Systems,Medium,511.67,34,2385.7,1094.4,2023,445975.16
+636,Control Unit,F-15,Aluminum,Vector Manufacturing,Low,,149,818.2,620.8,2018,276984.12
+637,Hydraulic Pump,KC-46,Aluminum,Precision Dynamics,High,129.07,20,401.3,484.1,2018,163784.56
+638,Hydraulic Pump,F/A-18,Titanium,AeroWorks,Low,35.92,15,2119.3,1299.4,2022,617002.29
+639,Control Unit,F-15,Steel,PRECISION_DYNAMICS,High,202.0,146,2389.9,1339.6,2026,671192.58
+640,Landing Gear Component,T-7A,Steel,Skyline Systems,Medium,250.89,15,1182.7,602.4,2018,321534.25
+641,Control Unit,F/A-18,Aluminum,Skyline Systems,Medium,1320.81,110,110.1,1579.7,2022,343620.09
+642,Landing Gear Component,F-15,Steel,Skyline Systems,Low,648.97,114,2462.0,498.5,2025,371430.7
+643,Landing Gear Component,KC-46,Aluminum,Vector Manufacturing,High,426.9,50,650.0,144.4,2020,193007.44
+644,Actuator,KC-46,Composite,Vector Manufacturing,Low,655.03,10,1043.5,1087.8,2022,356012.2
+645,Control Unit,T-7A,Aluminum,Precision Dynamics,Low,604.36,46,1899.6,210.6,2025,289416.3
+646,Hydraulic Pump,T-7A,Steel,Precision Dynamics,High,466.16,11,335.9,512.5,2024,228288.47
+647,Actuator,F/A-18,Aluminum,Skyline Systems,Medium,224.09,101,253.1,922.8,2020,147591.5
+648,Radar Assembly,T-7A,Steel,Precision Dynamics,Medium,990.75,133,,529.7,2024,276153.77
+649,Landing Gear Component,T-7A,Titanium,Precision Dynamics,Low,222.17,149,2753.3,402.7,2024,597791.83
+650,Landing Gear Component,F-15,Steel,AeroWorks,High,1167.63,120,961.7,1271.7,2022,637027.07
+651,Actuator,F-15,Aluminum,Precision Dynamics,Medium,318.5,116,1995.6,993.7,2021,341744.36
+652,Radar Assembly,F/A-18,Composite,Skyline Systems,Low,1102.43,132,2968.1,1514.8,2026,919840.17
+653,Hydraulic Pump,F/A-18,Titanium,Vector Manufacturing,Medium,1212.27,115,2021.6,1054.6,2025,659484.59
+654,Control Unit,F-15,Steel,VECTOR_MANUFACTURING,Low,205.48,97,1594.3,880.5,2026,282128.45
+655,Radar Assembly,F-15,Composite,Precision Dynamics,Medium,148.38,149,1581.9,485.0,2024,578743.85
+656,Radar Assembly,KC-46,Composite,AeroWorks,Low,1425.37,49,1155.7,1429.9,2021,852584.85
+657,Control Unit,F/A-18,Aluminum,AeroWorks,Low,705.31,62,1815.3,370.4,2018,266139.86
+658,Radar Assembly,T-7A,Aluminum,Precision Dynamics,Medium,952.75,136,2878.0,451.2,2019,640308.13
+659,Avionics Module,T-7A,Aluminum,Skyline Systems,High,54.43,47,2372.6,1518.0,2026,773695.9
+660,Hydraulic Pump,T-7A,Aluminum,Vector Manufacturing,Low,432.49,45,1295.7,1339.3,2021,287598.61
+661,Hydraulic Pump,T-7A,Steel,Vector Manufacturing,Low,767.99,23,1024.0,1110.9,2018,347920.93
+662,Control Unit,F/A-18,Composite,AeroWorks,High,,42,2655.3,89.3,2020,865760.79
+663,Avionics Module,KC-46,Composite,Skyline Systems,High,421.73,89,441.9,246.5,2018,303092.67
+664,Hydraulic Pump,F/A-18,Titanium,Precision Dynamics,Medium,1167.28,133,2554.8,909.9,2022,855907.92
+665,Radar Assembly,KC-46,Steel,AeroWorks,Low,1000.08,21,,1348.5,2023,633538.27
+666,Control Unit,F/A-18,Composite,Skyline Systems,Medium,190.6,102,2158.3,846.1,2021,588152.98
+667,Radar Assembly,F-15,Composite,AeroWorks,Low,454.2,115,2426.4,50.8,2024,491673.98
+668,Landing Gear Component,KC-46,Aluminum,Precision Dynamics,Low,372.04,134,1451.9,348.0,2022,222830.24
+669,Landing Gear Component,F-15,Titanium,Skyline Systems,Medium,674.94,112,609.2,1068.0,2026,490379.48
+670,Avionics Module,KC-46,Composite,Precision Dynamics,Medium,960.29,24,2540.5,1255.7,2024,1189546.9
+671,Landing Gear Component,F-15,Aluminum,Skyline Systems,Medium,661.46,73,1127.8,79.5,2018,228909.78
+672,Radar Assembly,F-15,Titanium,Precision Dynamics,Medium,381.91,142,989.2,97.1,2020,378493.66
+673,Radar Assembly,T-7A,Composite,Vector Manufacturing,Medium,1049.9,136,1549.6,485.1,2024,672920.65
+674,Avionics Module,KC-46,Composite,AeroWorks,Medium,885.02,92,1327.9,168.6,2022,469751.24
+675,Radar Assembly,F15,Composite,AeroWorks,High,788.58,144,2061.8,984.7,2024,1003904.91
+676,Control Unit,F-15,Steel,Skyline Systems,High,840.54,100,446.1,240.2,2021,272567.48
+677,Radar Assembly,F-15,Aluminum,Precision Dynamics,Medium,348.41,10,1329.6,1173.8,2018,593427.47
+678,Avionics Module,KC-46,Aluminum,Skyline Systems,Medium,1027.04,137,2679.4,1403.5,2025,616345.23
+679,Radar Assembly,T-7A,Titanium,AeroWorks,Medium,593.5,26,146.7,1747.5,2025,835084.19
+680,Landing Gear Component,F-15,Steel,Skyline Systems,Low,557.93,57,1393.7,1708.2,2023,431043.7
+681,Control Unit,F/A-18,Titanium,VECTOR_MANUFACTURING,Medium,241.61,36,1995.2,506.6,2021,657095.78
+682,Avionics Module,F/A-18,Steel,AeroWorks,Low,903.32,108,2667.6,72.3,2018,380182.14
+683,Landing Gear Component,F-15,Titanium,Precision Dynamics,Medium,911.94,5,1797.6,606.4,2024,803768.87
+684,Landing Gear Component,KC-46,Steel,Vector Manufacturing,Medium,523.64,96,2480.5,1281.1,2023,701090.75
+685,Hydraulic Pump,T-7A,Aluminum,Skyline Systems,Low,1292.58,129,699.2,126.4,2024,140704.42
+686,Control Unit,F-15,Aluminum,AeroWorks,Low,1271.28,118,1084.3,660.3,2019,264348.92
+687,Actuator,T-7A,Aluminum,AeroWorks,Medium,181.4,46,2828.7,550.5,2024,359677.71
+688,Radar Assembly,F/A-18,Aluminum,Vector Manufacturing,High,1048.66,134,2662.5,410.4,2024,792123.81
+689,Actuator,F-15,Composite,VECTOR_MANUFACTURING,Medium,602.88,54,1691.5,1276.9,2025,690660.62
+690,Control Unit,F/A-18,Titanium,Precision Dynamics,Medium,1499.58,102,1447.4,1193.2,2023,844264.2
+691,Landing Gear Component,F-15,Aluminum,Precision Dynamics,Low,353.03,76,1375.2,973.2,2024,292559.57
+692,Control Unit,F-15,Steel,Vector Manufacturing,Medium,435.18,11,214.0,1641.2,2021,411582.17
+693,Landing Gear Component,KC-46,Steel,AeroWorks,Low,674.32,1,2681.4,203.6,2024,468167.17
+694,Landing Gear Component,T-7A,Aluminum,AeroWorks,Medium,417.7,28,2461.7,286.4,2024,448107.75
+695,Avionics Module,F-15,Aluminum,Vector Manufacturing,High,1044.15,140,1390.5,702.5,2025,501563.97
+696,Hydraulic Pump,KC-46,Aluminum,AeroWorks,Medium,731.74,143,867.1,1187.5,2025,316410.36
+697,Control Unit,T-7A,Steel,Vector Manufacturing,Medium,346.9,62,1055.0,1059.7,2018,363766.95
+698,Radar Assembly,KC-46,Aluminum,Precision Dynamics,Low,769.43,145,404.6,151.8,2025,139008.24
+699,Avionics Module,T-7A,Aluminum,Vector Manufacturing,Low,1335.41,8,2176.5,1726.0,2025,706896.93
+700,Avionics Module,F/A-18,Aluminum,AeroWorks,Medium,1192.75,145,1687.7,563.0,2022,394125.37
+701,Radar Assembly,T-7A,Steel,Vector Manufacturing,High,758.27,35,732.9,659.0,2022,617420.39
+702,Radar Assembly,T-7A,Aluminum,AeroWorks,Low,446.97,6,1884.1,1130.1,2024,573120.88
+703,Hydraulic Pump,T-7A,Composite,AeroWorks,Medium,286.23,113,2938.5,1702.4,2022,658635.64
+704,Hydraulic Pump,F-15,Aluminum,Skyline Systems,Medium,1320.01,57,402.3,1199.6,2021,333359.77
+705,Avionics Module,F/A-18,Steel,Skyline Systems,Low,1071.05,44,1397.1,1719.5,2025,522725.29
+706,Radar Assembly,F-15,Titanium,Vector Manufacturing,Low,866.8,114,1502.7,353.9,2025,583580.28
+707,Avionics Module,f-15,Titanium,AeroWorks,Medium,1321.56,50,533.7,1121.5,2019,703781.52
+708,Radar Assembly,F-15,Aluminum,AeroWorks,Medium,200.1,113,1613.5,1495.4,2025,687778.89
+709,Actuator,F-15,Composite,Skyline Systems,Medium,1030.08,30,1833.7,926.1,2020,650778.35
+710,Actuator,KC-46,Composite,Vector Manufacturing,Medium,340.73,13,505.7,664.7,2019,242393.2
+711,Control Unit,F-15,Aluminum,Precision Dynamics,High,198.45,49,498.0,1772.9,2025,415070.94
+712,Radar Assembly,KC-46,Aluminum,Vector Manufacturing,High,709.1,91,2574.8,271.0,2020,680586.62
+713,Control Unit,F-15,Composite,Vector Manufacturing,High,593.34,34,961.7,751.5,2019,516486.32
+714,Control Unit,KC-46,Titanium,Vector Manufacturing,High,1412.94,22,1905.8,1574.6,2020,1662508.93
+715,Landing Gear Component,F/A-18,Aluminum,Skyline Systems,High,499.49,112,1895.2,1622.9,2022,684742.61
+716,Control Unit,T-7A,Aluminum,Skyline Systems,High,1226.06,74,2523.9,1765.1,2019,976953.67
+717,Radar Assembly,F/A-18,Steel,Skyline Systems,Medium,1128.26,65,2230.1,1595.0,2019,1003273.68
+718,Actuator,F/A-18,Steel,Skyline Systems,High,1008.53,36,2528.1,110.7,2021,550539.82
+719,Hydraulic Pump,F/A-18,Steel,Skyline Systems,High,1382.19,3,1890.6,1675.0,2019,930936.77
+720,Radar Assembly,T-7A,Composite,Skyline Systems,Medium,623.73,8,1370.4,782.1,2019,841411.94
+721,Avionics Module,F/A-18,Titanium,Precision Dynamics,Medium,,102,1205.0,1179.9,2026,710765.94
+722,Landing Gear Component,T-7A,Aluminum,Skyline Systems,Medium,258.2,12,1161.9,721.8,2023,306028.42
+723,Landing Gear Component,KC-46,Titanium,VECTOR_MANUFACTURING,High,428.13,37,1278.4,1468.3,2018,1165654.08
+724,Avionics Module,F/A-18,Titanium,Vector Manufacturing,Medium,,136,422.8,1045.1,2018,587188.79
+725,Control Unit,F/A-18,Aluminum,Skyline Systems,High,722.09,52,1294.9,1525.1,2025,610714.55
+726,Avionics Module,F-15,Aluminum,AeroWorks,High,525.2,111,1192.8,364.9,2020,268151.64
+727,Control Unit,F/A-18,Titanium,SKYLINE_SYSTEMS,High,339.85,52,142.3,349.3,2019,244304.86
+728,Avionics Module,F-15,Steel,Precision Dynamics,Low,737.74,139,854.4,803.9,2023,299399.18
+729,Actuator,F-15,Aluminum,AeroWorks,Medium,1080.66,123,2265.6,28.5,2025,304214.34
+730,Radar Assembly,KC-46,Titanium,AeroWorks,High,444.3,71,1750.7,1253.3,2021,1301905.05
+731,Control Unit,F-15,Steel,Skyline Systems,High,1141.42,102,2426.3,547.0,2024,654232.72
+732,Actuator,F/A-18,Steel,Vector Manufacturing,High,952.09,62,1646.4,1012.0,2021,554506.74
+733,Landing Gear Component,KC-46,Steel,Skyline Systems,Medium,1185.59,141,2568.1,144.6,2018,527225.95
+734,Control Unit,f-15,Composite,Precision Dynamics,Medium,391.35,54,2396.4,323.7,2025,588906.8
+735,Hydraulic Pump,F-15,Steel,AeroWorks,Low,953.92,125,330.9,1128.7,2026,232561.06
+736,Control Unit,F-15,Aluminum,Skyline Systems,High,247.53,92,2931.9,564.1,2026,631500.22
+737,Control Unit,F/A-18,Titanium,AeroWorks,Medium,558.42,96,83.7,402.2,2018,197978.02
+738,Actuator,T-7A,Steel,Vector Manufacturing,Medium,1092.05,53,1806.6,427.3,2023,376223.15
+739,Control Unit,KC-46,Aluminum,Vector Manufacturing,High,954.87,125,2385.8,402.4,2023,549857.62
+740,Landing Gear Component,F-15,Aluminum,Vector Manufacturing,Medium,298.03,112,1022.4,1128.7,2018,295844.05
+741,Control Unit,F-15,Aluminum,Precision Dynamics,Low,1290.35,122,1811.8,318.5,2026,302959.11
+742,Control Unit,F/A-18,Titanium,AeroWorks,Low,98.96,120,1111.9,665.6,2018,278619.79
+743,Radar Assembly,KC-46,Titanium,Precision Dynamics,High,900.92,24,219.4,1244.4,2020,915960.53
+744,Hydraulic Pump,F-15,Aluminum,Vector Manufacturing,Medium,1476.05,131,65.0,934.3,2026,204209.69
+745,Control Unit,F/A-18,Composite,AeroWorks,Low,806.63,126,320.8,1083.2,2023,302004.72
+746,Actuator,F-15,Composite,Vector Manufacturing,Medium,1204.99,37,331.3,466.6,2024,321092.06
+747,Radar Assembly,F-15,Aluminum,AeroWorks,Medium,900.87,147,1848.2,1680.2,2022,751697.45
+748,Hydraulic Pump,KC-46,Composite,AeroWorks,High,1178.97,79,1596.6,756.7,2024,697507.64
+749,Hydraulic Pump,F-15,Aluminum,AeroWorks,Medium,990.28,48,1388.2,530.8,2018,381190.61
+750,Avionics Module,F/A-18,Composite,Vector Manufacturing,Low,1042.88,34,2088.1,1629.7,2024,870204.14
+751,Landing Gear Component,KC-46,Composite,Skyline Systems,Low,357.16,55,89.8,1186.4,2018,269152.78
+752,Avionics Module,T-7A,Aluminum,Precision Dynamics,Medium,1117.89,6,842.1,1112.8,2019,471441.83
+753,Avionics Module,F-15,Steel,Skyline Systems,Medium,372.11,103,2341.1,1598.4,2022,713346.89
+754,Landing Gear Component,F/A-18,Composite,Skyline Systems,High,1471.35,106,2733.5,124.2,2022,824385.78
+755,Radar Assembly,KC-46,Composite,Skyline Systems,Medium,357.13,100,1337.5,1511.1,2019,771239.53
+756,Actuator,F/A-18,Composite,Skyline Systems,Medium,370.29,82,281.2,1226.6,2025,331445.41
+757,Control Unit,T-7A,Steel,AeroWorks,Medium,1290.84,55,2404.2,660.8,2020,675009.66
+758,Actuator,T-7A,Aluminum,Precision Dynamics,Medium,379.62,108,2660.1,476.3,2025,301534.85
+759,Avionics Module,T-7A,Composite,Skyline Systems,High,554.14,130,1264.4,206.6,2018,428095.38
+760,Control Unit,F-15,Steel,AeroWorks,Low,1077.67,14,760.3,1695.1,2020,465724.85
+761,Hydraulic Pump,KC-46,Steel,Precision Dynamics,High,254.95,58,170.2,272.6,2020,123463.56
+762,Radar Assembly,KC-46,Titanium,AeroWorks,Medium,255.43,149,1789.6,481.8,2023,755702.26
+763,Landing Gear Component,F-15,Steel,Vector Manufacturing,Low,739.81,129,2733.2,1250.2,2021,670491.77
+764,Landing Gear Component,KC-46,Aluminum,AeroWorks,Low,380.67,149,2046.5,1284.1,2019,376545.73
+765,Actuator,KC-46,Steel,AeroWorks,Low,368.77,28,979.1,306.2,2023,165857.3
+766,Control Unit,T-7A,Aluminum,Skyline Systems,High,33.67,70,1942.9,1469.2,2026,651147.89
+767,Radar Assembly,F/A-18,Steel,AeroWorks,Medium,568.27,20,2502.9,928.3,2019,850826.47
+768,Actuator,F/A-18,Composite,Precision Dynamics,Medium,491.01,130,1448.5,1530.3,2020,515407.76
+769,Avionics Module,KC-46,Titanium,Precision Dynamics,Medium,66.11,78,2466.5,175.4,2022,603648.15
+770,Actuator,F-15,Titanium,AeroWorks,Medium,939.43,37,1200.1,96.2,2024,291791.31
+771,Radar Assembly,KC-46,Aluminum,Vector Manufacturing,High,947.45,14,1071.6,1153.8,2019,811744.71
+772,Landing Gear Component,KC-46,Composite,Skyline Systems,High,124.78,110,1765.6,287.0,2020,480423.71
+773,Avionics Module,T-7A,Steel,AeroWorks,Medium,489.22,121,1415.5,954.4,2020,504937.59
+774,Control Unit,F/A-18,Titanium,Skyline Systems,High,1311.75,132,2932.3,45.1,2023,977260.85
+775,Landing Gear Component,T-7A,Aluminum,Skyline Systems,High,881.61,145,1568.5,1408.3,2018,570613.47
+776,Landing Gear Component,F-15,Aluminum,Skyline Systems,Medium,629.72,122,1180.1,1621.2,2023,450270.46
+777,Actuator,KC-46,Titanium,Skyline Systems,Medium,708.35,118,1209.0,1513.2,2021,497969.46
+778,Avionics Module,F/A-18,Composite,Vector Manufacturing,Low,328.25,121,1661.9,1725.9,2020,555101.06
+779,Hydraulic Pump,F-15,Steel,Precision Dynamics,High,,149,1090.5,1627.5,2025,653503.44
+780,Landing Gear Component,KC-46,Aluminum,Precision Dynamics,High,1372.73,69,2179.8,810.4,2025,694454.6
+781,Landing Gear Component,T-7A,Composite,Skyline Systems,Low,1367.78,114,1166.8,729.1,2025,458770.4
+782,Radar Assembly,T-7A,Titanium,Vector Manufacturing,High,351.42,123,1177.1,1615.2,2025,1018312.13
+783,Avionics Module,F-15,Composite,SKYLINE_SYSTEMS,High,479.9,18,1866.2,1670.0,2020,1204036.08
+784,Avionics Module,KC-46,Aluminum,AeroWorks,Low,257.72,103,220.1,1751.6,2025,274634.67
+785,Actuator,T-7A,Steel,Precision Dynamics,Medium,474.66,51,1979.9,1387.6,2019,554792.96
+786,Radar Assembly,KC-46,Composite,Skyline Systems,High,512.55,20,1534.7,379.5,2020,860249.91
+787,Avionics Module,KC-46,Aluminum,AeroWorks,High,957.0,26,1381.0,1702.0,2022,889550.69
+788,Control Unit,F-15,Steel,Vector Manufacturing,Low,300.68,18,2169.0,1705.9,2024,660486.42
+789,Radar Assembly,F-15,Composite,Vector Manufacturing,Medium,1380.71,134,,1205.7,2023,1067158.21
+790,Avionics Module,KC-46,Aluminum,Vector Manufacturing,Medium,172.59,116,2544.9,1546.0,2023,684748.17
+791,Avionics Module,T-7A,Aluminum,AeroWorks,Low,30.18,16,1149.4,1018.9,2021,286782.07
+792,Actuator,F/A-18,Steel,Skyline Systems,Medium,1285.32,94,1008.0,1700.5,2023,434542.04
+793,Control Unit,F/A-18,Aluminum,Skyline Systems,Low,1061.58,99,2154.5,187.2,2022,316160.75
+794,Control Unit,T-7A,Aluminum,Skyline Systems,Low,545.93,78,1762.1,1557.9,2022,363258.03
+795,Actuator,KC-46,Titanium,Vector Manufacturing,Medium,901.34,91,1910.1,118.8,2023,467882.8
+796,Hydraulic Pump,F-15,Steel,Precision Dynamics,Medium,350.85,136,1684.3,623.6,2023,327548.7
+797,Landing Gear Component,T-7A,Aluminum,Skyline Systems,Medium,269.22,78,2327.2,260.9,2020,397446.65
+798,Actuator,KC-46,Aluminum,Skyline Systems,High,717.3,99,602.5,872.9,2019,283397.59
+799,Hydraulic Pump,F/A-18,Composite,Vector Manufacturing,Medium,542.72,86,1684.9,433.4,2020,393484.94
+800,Actuator,F/A-18,Titanium,Vector Manufacturing,Medium,930.54,60,508.0,1714.7,2021,627515.97
+801,Avionics Module,KC-46,Composite,Precision Dynamics,Low,,133,1245.5,1015.6,2019,395195.94
+802,Hydraulic Pump,F-15,Titanium,Vector Manufacturing,Low,1001.13,62,2005.4,1618.0,2019,672137.56
+803,Radar Assembly,F/A-18,Composite,AeroWorks,Medium,1154.96,120,1499.5,514.9,2026,706963.35
+804,Landing Gear Component,F/A-18,Steel,Precision Dynamics,Low,266.62,91,1163.6,66.2,2020,164869.4
+805,Control Unit,f-15,Aluminum,Skyline Systems,Low,84.91,103,2659.5,1400.7,2024,412839.23
+806,Control Unit,F-15,Composite,AeroWorks,Low,670.59,114,2327.6,1270.2,2019,584118.2
+807,Radar Assembly,F/A-18,Titanium,Precision Dynamics,Medium,1165.56,110,1597.8,991.0,2026,1124117.75
+808,Avionics Module,F-15,Aluminum,Skyline Systems,Medium,983.15,85,,1471.3,2019,721990.89
+809,Actuator,KC-46,Aluminum,Skyline Systems,High,1058.78,92,1296.1,1515.4,2021,496725.49
+810,Landing Gear Component,T-7A,Steel,AeroWorks,High,616.2,76,2372.7,1066.5,2025,688843.83
+811,Avionics Module,F/A-18,Aluminum,Precision Dynamics,Medium,367.72,51,,1739.4,2019,449344.1
+812,Landing Gear Component,F/A-18,Aluminum,AeroWorks,Low,807.03,109,885.9,1301.1,2022,327208.91
+813,Control Unit,F-15,Aluminum,Skyline Systems,Medium,322.46,131,1040.7,1224.8,2025,360272.17
+814,Hydraulic Pump,KC-46,Titanium,Precision Dynamics,Low,1094.82,106,353.2,663.3,2018,276708.07
+815,Control Unit,T-7A,Titanium,Skyline Systems,Medium,311.51,116,1525.3,24.0,2018,370761.85
+816,Landing Gear Component,F/A-18,Titanium,Skyline Systems,Medium,451.07,124,609.1,448.9,2025,325706.12
+817,Avionics Module,F/A-18,Aluminum,Vector Manufacturing,Medium,769.69,55,1917.2,1379.8,2020,676377.85
+818,Avionics Module,T-7A,Aluminum,AeroWorks,Medium,740.33,10,602.7,1283.6,2026,481814.89
+819,Radar Assembly,T-7A,Steel,Vector Manufacturing,Medium,909.26,51,405.6,609.2,2026,432395.94
+820,Landing Gear Component,F/A-18,Titanium,AeroWorks,High,667.42,113,2908.5,1133.5,2025,1240445.8
+821,Avionics Module,F/A-18,Steel,AeroWorks,High,1380.82,122,1988.4,367.6,2026,603550.45
+822,Radar Assembly,T-7A,Aluminum,AeroWorks,Medium,1263.1,77,2811.9,489.3,2025,779652.95
+823,Avionics Module,T-7A,Aluminum,AeroWorks,Medium,1321.09,117,1490.1,1706.4,2021,657653.96
+824,Radar Assembly,T-7A,Aluminum,Vector Manufacturing,Low,951.68,12,138.9,755.5,2026,316634.78
+825,Radar Assembly,F-15,Titanium,AeroWorks,Medium,959.81,96,1740.1,456.1,2021,898524.49
+826,Avionics Module,F/A-18,Titanium,Skyline Systems,Medium,921.61,102,1692.7,887.1,2023,887094.08
+827,Control Unit,T-7A,Composite,Precision Dynamics,Medium,663.63,76,84.3,708.9,2018,272216.08
+828,Landing Gear Component,KC-46,Titanium,AeroWorks,Medium,496.72,107,2589.3,1318.6,2026,959224.47
+829,Landing Gear Component,T-7A,Titanium,Precision Dynamics,High,,74,1875.1,1732.6,2023,1163503.67
+830,Avionics Module,F/A-18,Steel,AeroWorks,Medium,57.79,79,2244.3,1073.3,2026,599410.22
+831,Hydraulic Pump,T-7A,Aluminum,Precision Dynamics,Medium,31.04,90,1502.0,1072.2,2021,293183.65
+832,Hydraulic Pump,F-15,Titanium,Skyline Systems,Medium,1280.43,119,1870.5,669.4,2020,633861.79
+833,Actuator,F-15,Aluminum,Skyline Systems,Medium,88.71,38,802.1,1025.0,2022,246236.26
+834,Avionics Module,T-7A,Titanium,Precision Dynamics,Medium,796.7,45,2922.3,588.4,2025,1080585.06
+835,Landing Gear Component,KC-46,Aluminum,Vector Manufacturing,Medium,930.18,63,1226.1,21.9,2022,253365.8
+836,Control Unit,KC-46,Steel,Skyline Systems,Medium,313.29,31,520.5,1561.7,2025,466687.05
+837,Control Unit,F 15,Composite,Precision Dynamics,Medium,1345.68,50,205.5,784.4,2019,316529.42
+838,Hydraulic Pump,F-15,Aluminum,Precision Dynamics,Low,301.34,53,1923.1,895.9,2024,304492.16
+839,Avionics Module,KC-46,Steel,AeroWorks,High,1329.08,47,2950.8,168.6,2024,983171.27
+840,Landing Gear Component,F15,Steel,Vector Manufacturing,Medium,1149.23,62,2691.6,1510.1,2026,963296.5
+841,Hydraulic Pump,F/A-18,Aluminum,Vector Manufacturing,Medium,376.3,76,2118.2,323.2,2018,321374.29
+842,Radar Assembly,F15,Steel,Precision Dynamics,Medium,,104,2972.2,750.9,2021,867915.46
+843,Landing Gear Component,T-7A,Steel,Skyline Systems,Medium,488.02,46,2179.6,1515.7,2018,719403.75
+844,Avionics Module,T-7A,Composite,Skyline Systems,Medium,608.97,126,1044.2,834.9,2021,477039.64
+845,Avionics Module,F/A-18,Composite,Skyline Systems,High,383.76,72,1819.6,1677.5,2024,1123251.24
+846,Avionics Module,KC-46,Aluminum,AeroWorks,Medium,1498.36,108,276.1,392.6,2023,249273.78
+847,Avionics Module,F/A-18,Titanium,Vector Manufacturing,Medium,359.89,18,696.2,1293.1,2024,638882.18
+848,Avionics Module,T-7A,Titanium,Vector Manufacturing,Medium,1249.34,26,1275.9,1760.8,2024,1091062.67
+849,Control Unit,KC-46,Aluminum,Vector Manufacturing,Low,255.49,68,637.4,998.3,2026,194978.26
+850,Radar Assembly,T-7A,Aluminum,Vector Manufacturing,Medium,1470.76,55,2862.4,1252.1,2025,1029237.16
+851,Landing Gear Component,F-15,Composite,Vector Manufacturing,Medium,353.77,74,2987.0,719.9,2023,756325.55
+852,Control Unit,F/A-18,Aluminum,Skyline Systems,Medium,644.1,24,,1357.4,2025,450029.77
+853,Landing Gear Component,F/A-18,Titanium,AeroWorks,Medium,846.67,71,2139.3,1637.8,2018,1002992.38
+854,Hydraulic Pump,KC-46,Composite,Precision Dynamics,Medium,198.02,103,1247.0,1271.4,2024,456574.28
+855,Hydraulic Pump,T-7A,Aluminum,AeroWorks,Medium,1228.89,109,452.9,1686.0,2022,388540.64
+856,Landing Gear Component,F 15,Titanium,AeroWorks,Low,426.53,37,1037.3,1067.8,2026,458550.96
+857,Hydraulic Pump,F 15,Composite,Vector Manufacturing,High,832.92,52,730.8,1047.3,2022,494587.42
+858,Avionics Module,T-7A,Titanium,Vector Manufacturing,Medium,833.46,79,1011.1,562.2,2019,577590.46
+859,Control Unit,F/A-18,Aluminum,Skyline Systems,Medium,911.91,78,676.5,1283.1,2024,331055.86
+860,Control Unit,F/A-18,Aluminum,Skyline Systems,Low,102.12,118,372.5,1589.9,2026,247811.47
+861,Landing Gear Component,KC-46,Composite,AeroWorks,Medium,269.56,59,683.6,1170.4,2018,508107.7
+862,Landing Gear Component,F15,Aluminum,AeroWorks,Low,258.56,100,2721.0,434.8,2018,383159.67
+863,Avionics Module,F-15,Titanium,Vector Manufacturing,Medium,467.04,132,292.3,988.5,2023,444962.85
+864,Control Unit,T-7A,Aluminum,Precision Dynamics,Medium,234.47,45,1001.3,1365.6,2023,411124.59
+865,Landing Gear Component,T-7A,Titanium,Skyline Systems,High,1384.44,123,1604.2,1692.1,2022,1471632.75
+866,Control Unit,T-7A,Composite,Precision Dynamics,Medium,779.17,50,1089.4,298.7,2018,303631.68
+867,Control Unit,T-7A,Titanium,AeroWorks,Medium,942.89,50,1572.1,246.9,2023,533936.88
+868,Landing Gear Component,KC-46,Composite,Vector Manufacturing,Medium,549.08,98,168.5,755.0,2023,286313.84
+869,Actuator,F/A-18,Aluminum,Vector Manufacturing,Medium,428.84,93,1959.8,243.6,2025,249774.23
+870,Avionics Module,F/A-18,Titanium,Skyline Systems,Medium,764.7,82,1707.9,1765.2,2021,1138557.52
+871,Actuator,F-15,Composite,PRECISION_DYNAMICS,Medium,455.6,35,2055.7,775.3,2021,529763.28
+872,Hydraulic Pump,T-7A,Titanium,Skyline Systems,Low,528.6,15,1719.1,969.8,2018,547742.47
+873,Avionics Module,F/A-18,Aluminum,Vector Manufacturing,Low,690.07,136,1336.2,424.2,2023,247140.99
+874,Avionics Module,F/A-18,Composite,Skyline Systems,Low,768.49,131,1076.4,819.4,2023,383843.18
+875,Control Unit,T-7A,Titanium,Precision Dynamics,High,1476.78,133,710.2,1772.8,2020,974853.12
+876,Radar Assembly,F/A-18,Titanium,Precision Dynamics,Medium,350.52,77,1520.2,889.9,2024,839190.27
+877,Radar Assembly,F/A-18,Composite,Skyline Systems,Low,742.2,132,117.1,35.7,2026,120008.57
+878,Control Unit,F/A-18,Aluminum,Precision Dynamics,High,241.28,71,1011.6,451.7,2019,305411.32
+879,Radar Assembly,F/A-18,Aluminum,Skyline Systems,Low,538.0,12,2046.5,1761.6,2023,768294.35
+880,Radar Assembly,F-15,Aluminum,AeroWorks,Medium,1081.62,30,361.8,1780.5,2024,706120.52
+881,Avionics Module,KC-46,Titanium,AEROWORKS,Medium,278.2,41,226.2,394.7,2018,211843.04
+882,Landing Gear Component,F-15,Aluminum,Vector Manufacturing,High,880.4,57,1970.4,1115.2,2019,602038.52
+883,Actuator,F/A-18,Steel,Precision Dynamics,Medium,636.72,140,,156.9,2021,211910.58
+884,Avionics Module,T-7A,Aluminum,Precision Dynamics,Medium,96.34,50,2413.4,1047.8,2019,694254.04
+885,Control Unit,F-15,Steel,Skyline Systems,High,1400.95,92,2814.4,244.1,2021,803368.43
+886,Control Unit,T-7A,Aluminum,Precision Dynamics,Low,632.13,41,2872.8,1477.2,2019,532998.54
+887,Avionics Module,T-7A,Titanium,Vector Manufacturing,High,1180.21,96,1299.8,1692.4,2026,1273093.74
+888,Hydraulic Pump,T-7A,Aluminum,AeroWorks,High,636.14,85,822.4,327.9,2023,246414.83
+889,Avionics Module,F/A-18,Steel,Vector Manufacturing,High,1407.29,23,1841.5,843.6,2020,803461.13
+890,Hydraulic Pump,F-15,Titanium,AeroWorks,Medium,449.9,69,1899.5,201.6,2025,499065.81
+891,Avionics Module,KC-46,Titanium,Precision Dynamics,Low,630.1,16,1882.1,623.7,2018,642166.45
+892,Control Unit,F/A-18,Composite,Skyline Systems,Medium,1143.12,133,992.5,135.9,2023,327017.56
+893,Radar Assembly,KC-46,Steel,Vector Manufacturing,Medium,528.63,105,228.7,490.9,2024,234018.01
+894,Landing Gear Component,F 15,Aluminum,AeroWorks,Medium,559.25,141,661.6,1782.6,2025,454288.3
+895,Control Unit,F-15,Composite,Skyline Systems,High,1492.34,131,497.1,99.4,2020,339878.09
+896,Radar Assembly,KC-46,Aluminum,AeroWorks,Medium,842.31,33,406.7,1549.0,2023,487818.51
+897,Radar Assembly,KC-46,Aluminum,AeroWorks,Medium,1040.28,106,2781.8,157.9,2024,619077.43
+898,Avionics Module,KC-46,Titanium,Vector Manufacturing,Medium,972.32,15,81.0,961.6,2025,444091.03
+899,Avionics Module,KC-46,Aluminum,Skyline Systems,Low,1245.33,144,1821.5,824.8,2019,392502.29
+900,Radar Assembly,F-15,Aluminum,Precision Dynamics,Low,,118,2844.5,1678.2,2026,845454.85
+901,Avionics Module,KC-46,Steel,Skyline Systems,Low,853.62,102,1105.8,374.3,2020,281846.17
+902,Avionics Module,T-7A,Aluminum,Precision Dynamics,High,455.94,149,1600.2,339.8,2021,434457.24
+903,Hydraulic Pump,F-15,Composite,Precision Dynamics,Medium,53.74,127,,1352.7,2019,588805.41
+904,Landing Gear Component,F-15,Composite,Precision Dynamics,Medium,929.32,129,978.8,1311.8,2019,688990.5
+905,Actuator,KC-46,Steel,Precision Dynamics,Medium,1241.69,15,1453.8,1264.5,2020,510610.2
+906,Control Unit,F/A-18,Steel,Vector Manufacturing,Medium,686.8,4,2458.6,66.5,2019,512388.07
+907,Actuator,KC-46,Steel,Precision Dynamics,High,263.77,144,2246.3,482.7,2024,425418.83
+908,Hydraulic Pump,F-15,Composite,Precision Dynamics,High,446.36,38,2433.0,1515.0,2023,1065618.58
+909,Actuator,F/A-18,Aluminum,Skyline Systems,Medium,774.78,64,2962.5,1089.5,2021,519305.96
+910,Avionics Module,F/A-18,Aluminum,Vector Manufacturing,High,1258.29,7,1136.2,1091.9,2022,806680.78
+911,Control Unit,F 15,Titanium,Precision Dynamics,Medium,274.19,93,2251.4,546.7,2023,594742.91
+912,Hydraulic Pump,T-7A,Titanium,Vector Manufacturing,Medium,925.98,123,1824.2,483.1,2019,589761.28
+913,Actuator,KC-46,Aluminum,Precision Dynamics,High,1134.99,126,2013.2,1704.9,2020,664886.73
+914,Landing Gear Component,KC-46,Steel,Skyline Systems,Medium,1405.35,87,2230.0,1315.4,2025,717455.9
+915,Radar Assembly,T-7A,Aluminum,Vector Manufacturing,Medium,192.72,99,2259.2,245.8,2018,457761.63
+916,Actuator,F-15,Composite,Precision Dynamics,Medium,1391.06,77,2661.8,1689.1,2026,863944.08
+917,Radar Assembly,KC-46,Aluminum,AeroWorks,Medium,910.17,67,1074.0,1056.6,2026,555551.18
+918,Control Unit,T-7A,Aluminum,Skyline Systems,Medium,1154.72,83,1974.3,613.4,2020,432980.75
+919,Hydraulic Pump,T-7A,Aluminum,AeroWorks,Medium,99.59,140,869.7,726.9,2020,183314.29
+920,Radar Assembly,f-15,Aluminum,Precision Dynamics,Medium,769.1,38,1799.9,1311.2,2019,726889.28
+921,Landing Gear Component,KC-46,Aluminum,Vector Manufacturing,Low,941.49,71,2263.5,689.8,2023,346397.37
+922,Radar Assembly,KC-46,Aluminum,Precision Dynamics,High,474.11,90,2381.4,1050.2,2019,922562.54
+923,Actuator,T-7A,Aluminum,Skyline Systems,Medium,658.84,85,1283.6,1284.7,2025,313573.73
+924,Avionics Module,T-7A,Aluminum,Skyline Systems,High,840.36,5,1545.8,367.8,2021,529295.22
+925,Hydraulic Pump,T-7A,Titanium,AeroWorks,Low,837.77,43,1028.2,1700.7,2026,620238.56
+926,Landing Gear Component,F/A-18,Titanium,Precision Dynamics,Medium,81.96,97,540.3,654.0,2025,315234.11
+927,Radar Assembly,F/A-18,Aluminum,Skyline Systems,Medium,670.43,104,811.1,766.5,2021,318956.27
+928,Hydraulic Pump,T-7A,Aluminum,AeroWorks,High,336.45,110,2739.9,1263.4,2023,604106.48
+929,Actuator,F-15,Aluminum,Precision Dynamics,Low,1376.71,148,954.5,1103.6,2018,276299.38
+930,Radar Assembly,F/A-18,Aluminum,Precision Dynamics,High,1465.34,101,2925.3,803.4,2018,1045389.44
+931,Radar Assembly,T-7A,Aluminum,Vector Manufacturing,Medium,463.48,87,754.8,1176.5,2022,483974.01
+932,Control Unit,KC-46,Steel,AeroWorks,Medium,279.27,50,2180.3,1627.0,2022,630692.27
+933,Hydraulic Pump,T-7A,Composite,Vector Manufacturing,Medium,344.87,56,1738.8,1444.5,2021,510977.36
+934,Radar Assembly,F/A-18,Composite,Precision Dynamics,Low,727.07,124,2102.7,1487.2,2018,880521.36
+935,Actuator,F/A-18,Titanium,Skyline Systems,Medium,1314.27,70,1946.1,480.0,2025,581173.12
+936,Landing Gear Component,T-7A,Titanium,Skyline Systems,Medium,760.05,107,2132.0,766.5,2021,638653.97
+937,Avionics Module,T-7A,Aluminum,Precision Dynamics,Medium,101.98,19,2720.4,1005.8,2022,629651.3
+938,Avionics Module,F-15,Steel,Vector Manufacturing,Medium,79.03,20,1707.9,98.7,2021,370134.02
+939,Actuator,T-7A,Steel,AeroWorks,Medium,356.54,33,240.8,1390.2,2022,269358.34
+940,Radar Assembly,F/A-18,Composite,AeroWorks,Low,1267.3,30,841.6,595.8,2023,630612.61
+941,Control Unit,T-7A,Composite,Vector Manufacturing,Low,939.79,91,2136.3,523.0,2024,437899.85
+942,Actuator,F15,Titanium,Skyline Systems,Low,853.18,95,1502.5,481.5,2022,361763.3
+943,Landing Gear Component,KC-46,Steel,Vector Manufacturing,Low,492.07,84,1663.7,524.4,2019,284147.29
+944,Actuator,T-7A,Composite,Precision Dynamics,Medium,1395.55,44,1805.9,621.7,2025,560954.89
+945,Avionics Module,F/A-18,Aluminum,AeroWorks,Low,510.14,86,1172.6,1096.6,2020,320787.62
+946,Avionics Module,F/A-18,Composite,AeroWorks,High,1255.72,18,2330.7,1058.7,2018,1138301.94
+947,Landing Gear Component,F-15,Aluminum,Precision Dynamics,Low,1345.94,71,2181.7,475.2,2018,482391.41
+948,Avionics Module,KC-46,Composite,AeroWorks,Low,735.34,24,2154.3,387.4,2024,528922.37
+949,Landing Gear Component,KC-46,Steel,Vector Manufacturing,High,1343.55,12,2157.3,1490.9,2021,1048998.66
+950,Hydraulic Pump,KC-46,Aluminum,AeroWorks,Medium,429.67,25,2675.5,185.0,2018,415142.19
+951,Avionics Module,F/A-18,Steel,Vector Manufacturing,Medium,994.48,17,1802.4,932.8,2025,770031.45
+952,Hydraulic Pump,F/A-18,Aluminum,AeroWorks,High,150.19,72,2902.5,946.6,2020,644911.86
+953,Radar Assembly,KC-46,Steel,AeroWorks,High,721.42,82,392.8,1042.0,2026,510099.67
+954,Actuator,T-7A,Steel,Precision Dynamics,Medium,341.65,91,1910.6,1596.5,2025,495137.75
+955,Control Unit,T-7A,Steel,AeroWorks,Low,112.89,66,2162.1,1130.6,2018,366339.29
+956,Radar Assembly,F/A-18,Composite,Precision Dynamics,Medium,25.51,27,1452.6,1753.1,2024,1057141.41
+957,Actuator,F/A-18,Aluminum,Precision Dynamics,High,500.63,4,893.1,1571.0,2023,436659.75
+958,Radar Assembly,T-7A,Aluminum,SKYLINE_SYSTEMS,High,892.51,107,1668.1,402.2,2019,549410.32
+959,Landing Gear Component,KC-46,Titanium,Skyline Systems,Low,693.74,147,1119.7,449.3,2021,356924.33
+960,Actuator,F/A-18,Aluminum,AeroWorks,Medium,466.62,42,2731.0,633.7,2022,444336.11
+961,Avionics Module,KC-46,Titanium,AeroWorks,Medium,1486.98,31,1096.1,716.9,2019,766653.78
+962,Actuator,F-15,Aluminum,AeroWorks,Low,1410.5,47,560.1,1004.3,2024,284875.66
+963,Landing Gear Component,F/A-18,Titanium,AeroWorks,Medium,205.97,32,1746.1,433.9,2020,602801.85
+964,Hydraulic Pump,KC-46,Titanium,AeroWorks,Medium,634.36,34,1212.1,415.8,2026,452240.21
+965,Landing Gear Component,KC-46,Composite,Precision Dynamics,Medium,980.29,74,323.9,698.9,2025,319280.38
+966,Radar Assembly,KC-46,Aluminum,SKYLINE_SYSTEMS,Low,1105.57,117,1711.9,1216.2,2023,602550.09
+967,Radar Assembly,F/A-18,Composite,Precision Dynamics,Medium,562.23,107,1632.0,1244.9,2019,775490.74
+968,Hydraulic Pump,KC-46,Titanium,Precision Dynamics,Low,1124.5,144,552.7,1757.5,2018,567814.69
+969,Landing Gear Component,KC-46,Aluminum,Precision Dynamics,Medium,203.74,54,1809.0,380.3,2019,382919.61
+970,Avionics Module,F15,Titanium,Skyline Systems,Low,511.08,74,1719.4,719.3,2022,580947.84
+971,Hydraulic Pump,F-15,Titanium,Precision Dynamics,High,1080.32,57,2329.9,1737.1,2025,1384457.5
+972,Actuator,T-7A,Aluminum,AeroWorks,Low,946.01,7,1110.2,1248.2,2019,243778.45
+973,Actuator,KC-46,Titanium,Precision Dynamics,Medium,1259.07,58,776.3,1074.3,2024,538544.94
+974,Actuator,KC-46,Aluminum,AeroWorks,Low,89.35,39,2855.6,980.6,2018,404826.21
+975,Avionics Module,F-15,Titanium,Precision Dynamics,Low,278.1,72,1701.2,154.4,2020,417235.81
+976,Hydraulic Pump,KC-46,Steel,Vector Manufacturing,Low,91.77,24,120.3,1610.2,2023,228462.4
+977,Avionics Module,F15,Titanium,Precision Dynamics,Low,304.33,111,2469.3,1133.4,2025,709102.86
+978,Radar Assembly,F/A-18,Composite,AeroWorks,Low,26.34,126,622.4,1037.6,2024,287885.69
+979,Actuator,T-7A,Aluminum,Skyline Systems,Medium,766.23,144,2366.7,980.3,2022,424615.73
+980,Radar Assembly,F/A-18,Composite,AeroWorks,Medium,801.91,13,2127.3,717.6,2018,833307.84
+981,Radar Assembly,T-7A,Steel,AeroWorks,Low,993.68,18,2907.7,473.3,2020,810740.43
+982,Control Unit,F-15,Composite,AeroWorks,Medium,589.67,145,2898.1,1364.5,2025,918261.49
+983,Radar Assembly,T-7A,Composite,Vector Manufacturing,Medium,24.75,127,852.3,927.0,2018,452335.36
+984,Radar Assembly,T-7A,Aluminum,Vector Manufacturing,Low,1017.36,88,2308.7,80.4,2024,434820.67
+985,Radar Assembly,T-7A,Titanium,Skyline Systems,Medium,100.35,48,977.9,730.4,2024,584210.84
+986,Radar Assembly,F/A-18,Aluminum,Skyline Systems,Low,1301.93,78,1902.4,1672.9,2024,695389.07
+987,Radar Assembly,F/A-18,Composite,Skyline Systems,Low,53.53,80,1809.3,685.5,2019,469295.01
+988,Hydraulic Pump,F/A-18,Steel,Skyline Systems,Medium,805.1,127,201.4,755.6,2020,220807.05
+989,Hydraulic Pump,F/A-18,Aluminum,SKYLINE_SYSTEMS,High,1344.48,79,55.3,1130.7,2019,301336.77
+990,Control Unit,T-7A,Composite,Vector Manufacturing,High,867.28,5,211.0,1447.0,2021,594904.21
+991,Actuator,F/A-18,Aluminum,Skyline Systems,High,920.46,105,418.7,1209.9,2022,331876.32
+992,Radar Assembly,F/A-18,Steel,AeroWorks,Medium,1028.78,116,802.7,1533.1,2019,649928.73
+993,Hydraulic Pump,F/A-18,Steel,Precision Dynamics,Low,201.17,45,2724.6,222.9,2023,341045.86
+994,Actuator,F-15,Aluminum,Vector Manufacturing,Medium,1018.89,18,1575.2,1665.8,2020,492133.77
+995,Radar Assembly,T-7A,Steel,Precision Dynamics,Low,1322.93,22,2398.8,1629.0,2023,1099213.8
+996,Radar Assembly,KC-46,Composite,AeroWorks,Low,1461.85,126,2521.4,944.1,2020,882287.4
+997,Radar Assembly,F/A-18,Aluminum,Vector Manufacturing,Low,675.72,67,2215.4,1132.0,2026,590128.51
+998,Actuator,KC-46,Titanium,Skyline Systems,Medium,529.87,79,1198.5,398.8,2020,360860.51
+999,Landing Gear Component,T-7A,Aluminum,Skyline Systems,Medium,1134.9,144,2597.0,817.3,2025,592816.24
+1000,Radar Assembly,F-15,Steel,Precision Dynamics,Low,823.45,10,2236.5,380.8,2019,619281.73
+1001,Control Unit,F/A-18,Aluminum,AeroWorks,Medium,400.81,31,2239.7,59.1,2018,363979.13
+1002,Control Unit,F-15,Composite,Precision Dynamics,Medium,274.79,125,2708.7,1766.0,2019,906792.95
+1003,Radar Assembly,F-15,Composite,Precision Dynamics,High,271.94,81,1812.0,481.3,2021,677678.57
+1004,Landing Gear Component,F/A-18,Aluminum,Vector Manufacturing,Low,699.58,5,1604.6,1075.7,2026,356584.35
+1005,Avionics Module,F/A-18,Aluminum,Precision Dynamics,Medium,,105,2674.9,554.4,2019,470968.24
+1006,Landing Gear Component,KC-46,Steel,AeroWorks,Low,49.18,21,1385.2,679.7,2025,299482.42
+1007,Landing Gear Component,F-15,Steel,Precision Dynamics,Medium,97.09,117,2442.2,728.0,2024,508488.07
+1008,Radar Assembly,KC-46,Titanium,Vector Manufacturing,Low,1396.23,119,199.4,616.4,2021,433183.1
+1009,Control Unit,F-15,Aluminum,Precision Dynamics,Low,127.98,123,43.8,1154.6,2021,162137.14
+1010,Radar Assembly,F-15,Aluminum,PRECISION_DYNAMICS,Medium,128.31,70,1603.7,1730.5,2026,612918.1
+1011,Hydraulic Pump,T-7A,Composite,Skyline Systems,Medium,687.76,40,257.9,783.0,2024,290518.55
+1012,Control Unit,KC-46,Titanium,SKYLINE_SYSTEMS,Low,382.75,132,2930.6,1752.5,2020,759872.07
+1013,Hydraulic Pump,T-7A,Composite,Precision Dynamics,High,1444.79,84,56.3,1208.7,2026,530123.66
+1014,Hydraulic Pump,F-15,Titanium,Vector Manufacturing,Low,1368.26,95,2165.7,1100.7,2021,535899.02
+1015,Radar Assembly,F-15,Composite,Skyline Systems,Medium,619.02,21,760.4,442.0,2018,487821.05
+1016,Landing Gear Component,F/A-18,Aluminum,AeroWorks,Medium,684.12,93,2904.0,132.0,2025,390645.61
+1017,Actuator,F/A-18,Aluminum,Precision Dynamics,Medium,575.17,87,1169.4,1536.4,2025,350926.59
+1018,Actuator,KC-46,Composite,Vector Manufacturing,Medium,76.04,44,120.8,1041.7,2021,253854.25
+1019,Avionics Module,F/A-18,Composite,Precision Dynamics,Low,453.41,115,119.7,757.7,2024,217483.05
+1020,Avionics Module,F-15,Aluminum,Skyline Systems,Medium,201.56,20,1678.0,1465.3,2020,503842.78
+1021,Avionics Module,KC-46,Titanium,Skyline Systems,Low,171.51,108,2960.7,572.8,2025,630607.57
+1022,Avionics Module,F-15,Titanium,Skyline Systems,Low,850.08,144,2940.1,1414.8,2021,828757.64
+1023,Landing Gear Component,F-15,Titanium,Vector Manufacturing,Medium,166.17,85,,603.8,2020,350614.53
+1024,Landing Gear Component,F/A-18,Aluminum,AeroWorks,High,172.34,16,1468.8,1659.2,2022,703885.13
+1025,Control Unit,F/A-18,Composite,Skyline Systems,High,731.16,83,337.3,497.0,2020,347225.7
+1026,Avionics Module,T-7A,Aluminum,Skyline Systems,High,674.58,79,1585.6,264.8,2023,443003.59
+1027,Avionics Module,KC-46,Steel,AEROWORKS,Medium,223.7,83,1815.1,1262.6,2024,598534.44
+1028,Hydraulic Pump,KC-46,Aluminum,Skyline Systems,Medium,26.58,41,783.1,309.9,2021,139656.12
+1029,Radar Assembly,F/A-18,Aluminum,AeroWorks,Medium,305.6,94,1851.9,1709.9,2025,688956.34
+1030,Actuator,KC-46,Steel,Precision Dynamics,High,369.12,40,2703.1,1186.9,2021,672756.67
+1031,Actuator,T-7A,Aluminum,Precision Dynamics,Medium,1204.37,84,42.8,430.9,2026,145597.68
+1032,Hydraulic Pump,F-15,Steel,AeroWorks,Medium,1374.85,89,717.6,391.7,2020,241876.64
+1033,Control Unit,KC-46,Aluminum,Vector Manufacturing,Medium,620.8,97,661.4,1664.5,2024,362883.61
+1034,Hydraulic Pump,F-15,Composite,AeroWorks,Medium,619.44,119,406.7,1102.0,2022,333459.77
+1035,Avionics Module,T-7A,Steel,Precision Dynamics,Low,1074.47,132,531.7,1610.9,2026,412473.64
+1036,Control Unit,KC-46,Composite,Vector Manufacturing,Medium,947.84,116,1892.7,216.2,2019,585752.36
+1037,Landing Gear Component,F-15,Aluminum,VECTOR_MANUFACTURING,Medium,292.53,119,344.0,1667.2,2019,299039.79
+1038,Avionics Module,F/A-18,Aluminum,AeroWorks,High,179.38,130,2226.1,945.7,2025,600124.03
+1039,Actuator,F/A-18,Titanium,Precision Dynamics,Medium,667.67,37,2665.6,1209.8,2026,769676.83
+1040,Control Unit,F 15,Titanium,Skyline Systems,High,855.95,44,2782.7,683.7,2024,1158157.45
+1041,Control Unit,F-15,Aluminum,Vector Manufacturing,Medium,225.29,80,1994.1,125.3,2022,275725.18
+1042,Landing Gear Component,T-7A,Aluminum,Vector Manufacturing,High,454.04,70,624.3,1725.2,2021,572424.67
+1043,Actuator,F/A-18,Titanium,Skyline Systems,Low,472.8,105,292.5,1790.4,2023,371320.69
+1044,Actuator,F-15,Aluminum,AeroWorks,High,406.72,2,726.8,668.9,2024,284343.26
+1045,Control Unit,T-7A,Titanium,Vector Manufacturing,Medium,701.93,21,2887.4,1700.1,2020,1232398.42
+1046,Avionics Module,KC-46,Aluminum,AeroWorks,Medium,986.53,112,2888.5,318.6,2018,470930.14
+1047,Hydraulic Pump,T-7A,Aluminum,AeroWorks,Low,773.9,123,1170.5,295.3,2018,165079.76
+1048,Radar Assembly,F-15,Steel,Skyline Systems,Medium,318.16,46,1004.3,150.1,2021,287758.23
+1049,Control Unit,F-15,Titanium,Skyline Systems,Medium,172.35,47,1549.6,716.5,2024,567103.06
+1050,Avionics Module,F/A-18,Aluminum,AeroWorks,Medium,1236.37,84,903.4,113.1,2021,279087.93
+1051,Radar Assembly,T-7A,Titanium,AeroWorks,High,729.37,72,2939.8,722.5,2023,1564944.19
+1052,Actuator,T-7A,Steel,Skyline Systems,Medium,111.97,26,694.8,266.3,2022,143832.68
+1053,Radar Assembly,F-15,Titanium,Precision Dynamics,Medium,,75,1132.7,1320.3,2020,763531.13
+1054,Landing Gear Component,f-15,Steel,Skyline Systems,Medium,1209.97,123,1310.9,1503.4,2024,610455.78
+1055,Avionics Module,F/A-18,Composite,Precision Dynamics,High,1132.55,109,410.2,1244.3,2024,641103.63
+1056,Landing Gear Component,T-7A,Titanium,Skyline Systems,High,1316.21,122,1173.2,376.9,2026,718945.17
+1057,Actuator,KC-46,Composite,Precision Dynamics,Medium,911.09,96,2575.9,1385.0,2025,770605.02
+1058,Control Unit,T-7A,Steel,Precision Dynamics,High,645.9,131,455.5,464.1,2021,261255.96
+1059,Actuator,F-15,Aluminum,Precision Dynamics,Medium,651.42,38,1768.7,1371.9,2024,411751.05
+1060,Hydraulic Pump,KC-46,Titanium,Skyline Systems,High,307.12,7,1243.6,1030.0,2021,733622.71
+1061,Control Unit,F-15,Steel,Skyline Systems,High,983.18,17,544.8,672.7,2025,450295.12
+1062,Control Unit,KC-46,Composite,Skyline Systems,Medium,885.9,148,76.5,168.6,2023,151664.78
+1063,Avionics Module,F-15,Titanium,Skyline Systems,Low,249.2,96,849.1,1493.0,2025,500972.87
+1064,Control Unit,T-7A,Aluminum,AeroWorks,Medium,1330.78,37,223.0,1692.6,2020,476884.8
+1065,Control Unit,F-15,Steel,Vector Manufacturing,Low,565.33,128,1155.2,1205.3,2018,352969.43
+1066,Actuator,F-15,Aluminum,Skyline Systems,High,93.61,47,2438.2,1736.9,2019,648368.46
+1067,Landing Gear Component,T-7A,Steel,Skyline Systems,Medium,505.26,89,2170.3,1682.7,2022,591667.66
+1068,Radar Assembly,T-7A,Titanium,Vector Manufacturing,Medium,1307.39,38,2844.3,366.4,2026,1339171.18
+1069,Actuator,F-15,Steel,Vector Manufacturing,High,1377.1,15,1304.0,1321.6,2023,647762.91
+1070,Avionics Module,KC-46,Composite,Skyline Systems,Low,745.79,40,2135.1,641.8,2025,598110.72
+1071,Control Unit,F/A-18,Steel,Vector Manufacturing,Medium,1435.38,34,2009.4,887.8,2022,659448.06
+1072,Hydraulic Pump,F/A-18,Steel,Precision Dynamics,Medium,1315.36,83,682.5,299.4,2026,211801.02
+1073,Control Unit,F/A-18,Steel,Skyline Systems,Medium,1241.34,4,938.6,1755.1,2026,681629.77
+1074,Radar Assembly,F/A-18,Composite,Precision Dynamics,Low,1292.37,36,1608.3,1312.5,2019,916151.86
+1075,Actuator,F-15,Composite,Skyline Systems,Low,585.18,85,,495.1,2025,412094.62
+1076,Avionics Module,F/A-18,Aluminum,AeroWorks,Medium,1139.57,59,1407.0,681.2,2018,454580.34
+1077,Control Unit,F-15,Steel,Vector Manufacturing,Medium,874.46,95,714.1,772.0,2023,271526.12
+1078,Avionics Module,F-15,Aluminum,AeroWorks,Medium,1085.13,98,2980.7,1350.6,2021,808724.51
+1079,Actuator,F/A-18,Composite,Skyline Systems,Low,283.12,144,382.1,1667.7,2020,313725.77
+1080,Landing Gear Component,T-7A,Steel,AeroWorks,Medium,1102.46,125,2869.4,592.2,2026,564317.43
+1081,Landing Gear Component,KC-46,Titanium,AeroWorks,Medium,1437.24,35,2434.8,861.1,2023,994905.84
+1082,Landing Gear Component,F/A-18,Aluminum,Vector Manufacturing,Medium,467.94,104,2523.1,1075.9,2019,531033.68
+1083,Landing Gear Component,F/A-18,Aluminum,Vector Manufacturing,Medium,1479.52,94,2393.0,720.2,2019,576130.63
+1084,Radar Assembly,KC-46,Steel,AeroWorks,Medium,580.0,89,656.2,917.4,2019,416544.26
+1085,Hydraulic Pump,T-7A,Aluminum,AeroWorks,Medium,315.59,120,1912.4,208.2,2020,263649.37
+1086,Landing Gear Component,KC-46,Aluminum,Vector Manufacturing,High,186.18,23,2280.0,318.5,2018,442491.53
+1087,Control Unit,KC-46,Composite,Vector Manufacturing,Medium,1181.74,56,2247.2,734.0,2020,671489.53
+1088,Landing Gear Component,KC-46,Steel,AeroWorks,Medium,841.14,122,843.8,1648.6,2024,424527.15
+1089,Radar Assembly,KC-46,Aluminum,Skyline Systems,Low,474.55,133,576.1,641.9,2025,211218.26
+1090,Avionics Module,F/A-18,Aluminum,Precision Dynamics,Low,920.51,6,1011.2,464.6,2025,327104.32
+1091,Radar Assembly,F/A-18,Composite,Skyline Systems,Low,511.51,71,1460.3,1342.3,2022,803245.49
+1092,Actuator,F/A-18,Steel,Precision Dynamics,High,683.57,40,1738.4,1709.5,2024,742247.17
+1093,Landing Gear Component,F-15,Steel,AeroWorks,High,1296.74,26,2517.4,837.2,2026,904083.62
+1094,Actuator,T-7A,Aluminum,Precision Dynamics,Low,1008.89,9,2316.3,35.3,2018,285155.53
+1095,Hydraulic Pump,T-7A,Aluminum,Skyline Systems,Low,1148.35,81,2041.4,1244.9,2026,400210.43
+1096,Avionics Module,KC-46,Aluminum,Vector Manufacturing,Medium,883.57,100,819.9,758.8,2024,284025.17
+1097,Landing Gear Component,F-15,Steel,AeroWorks,Medium,1487.27,80,1457.5,1219.1,2021,579672.87
+1098,Control Unit,F/A-18,Aluminum,Vector Manufacturing,Medium,377.29,55,1032.9,514.3,2022,284488.86
+1099,Avionics Module,F-15,Aluminum,SKYLINE_SYSTEMS,Medium,408.19,115,735.4,24.3,2021,128667.75
+1100,Actuator,KC-46,Steel,Vector Manufacturing,High,156.99,98,70.3,633.2,2019,137928.26
+1101,Actuator,F/A-18,Composite,Vector Manufacturing,Medium,839.95,136,1044.8,1274.5,2020,455899.47
+1102,Actuator,F-15,Steel,AeroWorks,Medium,927.77,52,798.1,719.7,2020,307433.87
+1103,Landing Gear Component,T-7A,Titanium,AeroWorks,Medium,1094.42,36,1732.8,410.1,2018,669946.05
+1104,Avionics Module,KC-46,Titanium,Vector Manufacturing,Medium,516.46,68,224.4,845.9,2022,401264.56
+1105,Hydraulic Pump,KC-46,Titanium,AeroWorks,High,38.14,76,840.7,1359.2,2022,633404.11
+1106,Hydraulic Pump,F-15,Aluminum,AeroWorks,Low,955.7,69,172.5,232.6,2020,119540.11
+1107,Hydraulic Pump,F/A-18,Titanium,Precision Dynamics,Medium,1498.07,125,1938.6,1251.3,2019,783036.73
+1108,Landing Gear Component,F-15,Titanium,Vector Manufacturing,Medium,455.93,7,1721.8,1207.9,2026,879083.34
+1109,Landing Gear Component,F/A-18,Steel,Vector Manufacturing,High,292.22,79,1038.9,679.9,2024,451967.67
+1110,Avionics Module,T-7A,Composite,Skyline Systems,Medium,437.02,65,476.1,1747.2,2022,586805.6
+1111,Radar Assembly,F/A-18,Composite,AeroWorks,Medium,649.61,32,2875.4,1612.6,2024,1265608.0
+1112,Hydraulic Pump,F-15,Aluminum,Precision Dynamics,High,391.35,96,1769.8,582.8,2021,380426.99
+1113,Hydraulic Pump,T-7A,Titanium,Skyline Systems,High,533.5,120,2050.2,75.3,2019,596264.95
+1114,Hydraulic Pump,F-15,Aluminum,AeroWorks,Medium,,82,1612.8,568.8,2024,335927.61
+1115,Hydraulic Pump,F-15,Titanium,Skyline Systems,High,530.64,13,2427.3,384.4,2024,848246.67
+1116,Actuator,F-15,Aluminum,AeroWorks,Medium,,12,2693.3,994.1,2023,456907.29
+1117,Landing Gear Component,F-15,Aluminum,Precision Dynamics,Medium,79.25,63,1172.8,1655.4,2023,446591.63
+1118,Radar Assembly,F/A-18,Steel,AeroWorks,High,1378.55,100,2082.5,1569.2,2018,1341536.65
+1119,Control Unit,KC-46,Titanium,Skyline Systems,Medium,622.19,47,720.5,564.4,2023,372756.37
+1120,Actuator,KC-46,Composite,Vector Manufacturing,Medium,505.65,47,1969.5,782.9,2023,503153.13
+1121,Avionics Module,F-15,Aluminum,AeroWorks,High,148.0,129,1221.5,85.0,2021,235179.61
+1122,Avionics Module,F-15,Aluminum,Vector Manufacturing,High,958.59,3,60.1,988.6,2020,398353.61
+1123,Hydraulic Pump,F/A-18,Titanium,Skyline Systems,High,1298.46,12,2868.4,132.8,2026,1051021.22
+1124,Hydraulic Pump,T-7A,Aluminum,Vector Manufacturing,Medium,80.91,24,2610.6,1690.7,2021,604667.0
+1125,Landing Gear Component,T-7A,Aluminum,Vector Manufacturing,High,235.0,147,900.9,1563.1,2020,504663.45
+1126,Landing Gear Component,KC-46,Composite,AeroWorks,Low,236.66,75,2993.4,401.3,2024,489947.79
+1127,Landing Gear Component,F/A-18,Aluminum,Skyline Systems,Medium,911.37,24,978.7,1264.9,2022,408764.79
+1128,Radar Assembly,F-15,Aluminum,Skyline Systems,Medium,1383.42,47,1398.2,1031.1,2023,691168.1
+1129,Radar Assembly,F-15,Steel,AeroWorks,High,667.9,145,2559.7,1446.4,2023,1124448.02
+1130,Radar Assembly,F-15,Titanium,Precision Dynamics,High,528.83,104,941.6,866.7,2021,962059.42
+1131,Actuator,F-15,Steel,Vector Manufacturing,Medium,1153.44,34,1373.6,361.4,2019,398196.3
+1132,Control Unit,KC-46,Titanium,Skyline Systems,Medium,1119.0,36,2010.1,1158.9,2019,1111267.24
+1133,Control Unit,F/A-18,Composite,Precision Dynamics,Medium,385.2,12,426.2,162.9,2026,166859.36
+1134,Control Unit,KC-46,Aluminum,Precision Dynamics,Medium,258.02,116,1290.2,1060.6,2022,351349.23
+1135,Radar Assembly,T-7A,Titanium,Vector Manufacturing,Medium,549.56,21,955.9,398.6,2021,627339.41
+1136,Avionics Module,T-7A,Steel,Precision Dynamics,Low,1167.89,43,2043.3,1239.2,2020,654434.04
+1137,Control Unit,F/A-18,Composite,AeroWorks,Medium,1048.69,52,442.5,1493.9,2024,558880.15
+1138,Actuator,KC-46,Titanium,Skyline Systems,High,1005.46,93,728.9,215.0,2026,403435.86
+1139,Control Unit,F-15,Steel,Vector Manufacturing,Medium,1247.55,91,2145.7,732.5,2024,552091.56
+1140,Radar Assembly,F-15,Aluminum,AeroWorks,High,430.15,120,502.4,1325.7,2022,532642.61
+1141,Landing Gear Component,F/A-18,Aluminum,Precision Dynamics,Medium,522.73,45,1289.2,311.4,2022,249324.75
+1142,Actuator,F/A-18,Aluminum,Precision Dynamics,Medium,82.66,58,2150.1,1028.4,2025,398610.15
+1143,Landing Gear Component,T-7A,Steel,AeroWorks,Low,1305.74,58,2305.8,1215.9,2025,582954.16
+1144,Landing Gear Component,T-7A,Aluminum,Skyline Systems,Medium,882.0,7,320.8,651.5,2021,277876.48
+1145,Hydraulic Pump,T-7A,Steel,Precision Dynamics,Medium,461.22,110,2561.9,1500.9,2026,584178.91
+1146,Actuator,F/A-18,Aluminum,AeroWorks,Medium,122.74,80,2183.0,929.0,2025,360492.58
+1147,Radar Assembly,F/A-18,Composite,Precision Dynamics,Low,1090.65,71,1044.3,1136.1,2025,637487.36
+1148,Control Unit,KC-46,Composite,Vector Manufacturing,Medium,1128.13,149,2300.9,270.8,2018,606590.38
+1149,Control Unit,F-15,Aluminum,Vector Manufacturing,Medium,1005.94,27,2195.8,61.2,2019,402592.8
+1150,Landing Gear Component,T-7A,Aluminum,Skyline Systems,Medium,321.6,145,1818.6,110.3,2020,236682.57
+1151,Actuator,T-7A,Aluminum,Precision Dynamics,Low,1371.56,102,1693.1,1629.0,2024,394779.21
+1152,Radar Assembly,KC-46,Composite,Vector Manufacturing,Medium,1134.67,33,2214.7,1591.1,2018,1241424.85
+1153,Actuator,T-7A,Aluminum,AeroWorks,Medium,993.48,102,2997.8,1457.5,2018,491674.5
+1154,Landing Gear Component,F/A-18,Titanium,Skyline Systems,Medium,983.4,113,1752.5,375.3,2018,547873.52
+1155,Hydraulic Pump,F/A-18,Titanium,Skyline Systems,Medium,1358.45,55,2433.8,955.3,2019,889404.59
+1156,Radar Assembly,F/A-18,Steel,Skyline Systems,Low,1393.89,52,2243.1,1437.1,2026,836760.1
+1157,Avionics Module,F/A-18,Titanium,AeroWorks,High,901.54,125,2573.2,1220.9,2024,1115399.05
+1158,Landing Gear Component,F-15,Titanium,Skyline Systems,Low,636.67,24,2865.4,225.6,2024,659888.41
+1159,Actuator,T-7A,Composite,Skyline Systems,Medium,558.33,2,611.5,1614.1,2020,570016.09
+1160,Actuator,F-15,Aluminum,Vector Manufacturing,Low,1232.24,100,529.8,306.0,2023,138190.92
+1161,Radar Assembly,T-7A,Composite,AeroWorks,Medium,974.02,136,1775.6,325.8,2025,648559.05
+1162,Actuator,KC-46,Aluminum,Skyline Systems,Medium,134.35,75,1369.9,1623.8,2022,401251.48
+1163,Landing Gear Component,KC-46,Titanium,Vector Manufacturing,High,230.44,21,1729.3,882.6,2025,981922.8
+1164,Radar Assembly,F-15,Composite,Precision Dynamics,Medium,1352.28,81,2402.2,683.7,2023,1089474.18
+1165,Radar Assembly,KC-46,Steel,Skyline Systems,Medium,1329.06,38,2797.9,1005.5,2020,833151.14
+1166,Avionics Module,F-15,Steel,AeroWorks,Low,1428.71,124,1275.6,1766.9,2023,640801.29
+1167,Avionics Module,F/A-18,Aluminum,Skyline Systems,Low,653.22,92,2165.1,232.9,2026,332079.43
+1168,Actuator,F-15,Titanium,Skyline Systems,Medium,1180.41,51,622.5,1367.4,2025,701060.59
+1169,Landing Gear Component,F-15,Titanium,AEROWORKS,Medium,1245.77,94,1622.3,615.1,2022,638918.62
+1170,Landing Gear Component,F-15,Titanium,AeroWorks,Medium,487.23,100,104.5,228.3,2023,131775.98
+1171,Radar Assembly,F-15,Titanium,Skyline Systems,High,235.1,102,1531.1,771.0,2026,923111.48
+1172,Radar Assembly,KC-46,Aluminum,AeroWorks,Medium,1495.6,55,1654.2,996.8,2024,702307.93
+1173,Actuator,F-15,Aluminum,Precision Dynamics,High,64.72,86,2216.9,386.6,2022,374914.62
+1174,Hydraulic Pump,F/A-18,Aluminum,AeroWorks,Medium,904.06,7,1962.5,741.4,2020,481891.8
+1175,Avionics Module,F15,Titanium,Vector Manufacturing,High,982.31,61,1100.9,1151.5,2026,999610.63
+1176,Actuator,KC-46,Aluminum,Skyline Systems,Medium,1029.05,57,57.0,1046.1,2026,229063.09
+1177,Hydraulic Pump,KC-46,Composite,Vector Manufacturing,Medium,398.33,80,381.8,1307.2,2018,372887.19
+1178,Hydraulic Pump,F-15,Steel,AeroWorks,High,1087.94,142,2920.3,1508.8,2018,841336.17
+1179,Hydraulic Pump,KC-46,Aluminum,AeroWorks,Medium,340.27,143,2770.1,748.3,2019,398391.6
+1180,Avionics Module,T-7A,Steel,Skyline Systems,High,1246.98,73,1002.3,772.9,2021,652196.55
+1181,Radar Assembly,F-15,Composite,Skyline Systems,Medium,344.29,97,806.2,904.1,2019,560655.45
+1182,Landing Gear Component,F/A-18,Aluminum,Vector Manufacturing,Low,1051.12,17,1331.8,1028.1,2025,432725.91
+1183,Control Unit,KC-46,Aluminum,Vector Manufacturing,Medium,1179.45,72,2082.2,212.8,2026,395386.83
+1184,Actuator,F/A-18,Aluminum,Vector Manufacturing,Medium,299.64,103,1096.2,576.5,2019,167508.62
+1185,Actuator,f-15,Aluminum,AeroWorks,High,372.22,102,239.2,326.0,2025,116069.88
+1186,Hydraulic Pump,KC-46,Steel,Precision Dynamics,High,1173.07,144,1232.3,706.8,2019,427899.79
+1187,Avionics Module,KC-46,Composite,Vector Manufacturing,Low,147.28,70,811.3,1752.6,2025,500972.26
+1188,Radar Assembly,KC-46,Aluminum,Skyline Systems,Low,302.33,136,1001.8,1057.3,2021,318165.39
+1189,Radar Assembly,KC-46,Steel,Vector Manufacturing,Low,694.19,146,522.4,784.3,2018,304862.22
+1190,Avionics Module,KC-46,Aluminum,Skyline Systems,Medium,1396.67,86,1990.2,1027.4,2021,543033.18
+1191,Actuator,F/A-18,Steel,AeroWorks,Low,851.58,14,1598.8,1211.0,2025,365108.05
+1192,Hydraulic Pump,F-15,Steel,Precision Dynamics,Medium,593.76,57,841.8,794.2,2026,328344.44
+1193,Hydraulic Pump,T-7A,Titanium,Vector Manufacturing,Medium,1467.99,114,1679.4,816.9,2019,596932.61
+1194,Control Unit,F-15,Aluminum,Skyline Systems,High,706.29,87,1498.4,1268.5,2025,567347.91
+1195,Radar Assembly,F/A-18,Steel,AeroWorks,Medium,661.93,140,2396.1,128.3,2020,607106.42
+1196,Radar Assembly,T-7A,Composite,AeroWorks,Medium,629.23,122,2869.7,981.3,2022,1116310.32
+1197,Control Unit,KC-46,Aluminum,Vector Manufacturing,Low,482.03,10,426.8,994.2,2018,248865.47
+1198,Landing Gear Component,F/A-18,Aluminum,Vector Manufacturing,High,502.03,129,2656.4,1367.0,2026,769949.2
+1199,Control Unit,F/A-18,Aluminum,Vector Manufacturing,Low,1038.0,54,2126.2,1769.1,2025,568225.12
+1200,Radar Assembly,T-7A,Steel,AeroWorks,Low,80.44,123,2090.0,1436.4,2023,662651.87

@@ -1,0 +1,3 @@
+Government Estimating Notes
+
+Government estimating requires reproducible assumptions, documented data lineage, defensible methods, and clear explanations of major cost drivers. Historical analogies should identify relevant differences between programs.

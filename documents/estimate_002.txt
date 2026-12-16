@@ -1,0 +1,3 @@
+Avionics Module Estimate
+
+Avionics module cost was driven by engineering labor, electronics complexity, testing requirements, and limited initial production quantities. Reuse of qualified designs reduced later engineering effort.

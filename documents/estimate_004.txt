@@ -1,0 +1,3 @@
+Cross Platform Normalization
+
+Cross-platform analysis required standard platform names, common currency-year assumptions, consistent weight units, supplier normalization, and comparable labor categories before historical estimates could be compared.

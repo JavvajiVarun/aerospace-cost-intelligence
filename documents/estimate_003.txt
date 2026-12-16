@@ -1,0 +1,3 @@
+Radar Assembly Analysis
+
+Radar assemblies had elevated cost due to high engineering hours, specialized materials, integration testing, and complex supplier components. Larger production lots reduced unit cost.
