@@ -1,4 +1,4 @@
-# Aerospace Cost Intelligence — Interview Demo
+# Aerospace Cost Intelligence 
 
 A portfolio project aligned to data/cost modeling work: messy-data ETL, SQL persistence, statistical/ML cost estimation, and retrieval-grounded analysis of unstructured estimating notes.
 
